@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: probsciProV2\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.themes.probsciProV2.name"
+msgstr "Probecell Science Pro v2 Theme"
+
+msgid "plugins.themes.probsciProV2.description"
+msgstr "Light-theme OJS journal design with interactive Three.js particle animations, 3D issue deck, topic filtering, and instant search."
+
+msgid "plugins.themes.probsciProV2.option.eIssn.label"
+msgstr "E-ISSN"
+
+msgid "plugins.themes.probsciProV2.option.eIssn.description"
+msgstr "Online ISSN displayed in the header, hero, and footer."
+
+msgid "plugins.themes.probsciProV2.option.submitEmail.label"
+msgstr "Editorial Office Email"
+
+msgid "plugins.themes.probsciProV2.option.submitEmail.description"
+msgstr "Email address used for manuscript submission and contact links."
+
+msgid "plugins.themes.probsciProV2.option.enableParticles.label"
+msgstr "Enable interactive Three.js particle background"

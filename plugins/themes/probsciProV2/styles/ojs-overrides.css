@@ -1,0 +1,256 @@
+/* OJS Inner Pages & Component Overrides for Probecell Science Pro v2 Theme */
+.ojs-page {
+  padding-top: 120px;
+  padding-bottom: 96px;
+  min-height: 75svh;
+  position: relative;
+  z-index: 1;
+}
+
+.ojs-card {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: clamp(24px, 4vw, 48px);
+  box-shadow: 0 30px 60px -36px rgba(12, 18, 48, 0.25);
+  backdrop-filter: blur(8px);
+}
+
+.ojs-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+
+.ojs-breadcrumbs a {
+  text-decoration: none;
+  color: var(--blue);
+  font-weight: 600;
+}
+
+.ojs-breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+.ojs-page-title {
+  font-size: clamp(2rem, 4.2vw, 3.4rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  margin-bottom: 18px;
+}
+
+.ojs-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 28px;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.ojs-meta-bar strong {
+  color: var(--ink);
+}
+
+.ojs-authors {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.ojs-author-item .name {
+  font-weight: 700;
+  font-size: 1.08rem;
+}
+
+.ojs-author-item .affiliation {
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.ojs-abstract {
+  font-size: 1.05rem;
+  line-height: 1.72;
+  color: var(--ink);
+  margin-bottom: 28px;
+}
+
+.ojs-abstract h2,
+.ojs-section h2 {
+  font-size: 1.35rem;
+  margin-bottom: 12px;
+  letter-spacing: -0.02em;
+}
+
+.ojs-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.ojs-galleys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.ojs-cite-box {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px 22px;
+  margin-top: 24px;
+}
+
+.ojs-cite-box .serif {
+  font-family: Newsreader, Georgia, serif;
+  color: var(--muted);
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+/* Issue Archive Grid */
+.ojs-issues-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.ojs-issue-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
+}
+
+.ojs-issue-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 48px -24px rgba(12, 18, 48, 0.25);
+}
+
+.ojs-issue-card h3 {
+  font-size: 1.45rem;
+  letter-spacing: -0.025em;
+}
+
+.ojs-issue-card .date {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* OJS Forms & Tables (Submissions, Login, Search, Static Pages) */
+.ojs-prose {
+  line-height: 1.7;
+  color: var(--ink);
+}
+
+.ojs-prose h1,
+.ojs-prose h2,
+.ojs-prose h3,
+.ojs-prose h4 {
+  margin-top: 28px;
+  margin-bottom: 12px;
+  letter-spacing: -0.02em;
+}
+
+.ojs-prose p {
+  margin-bottom: 14px;
+}
+
+.ojs-prose ul,
+.ojs-prose ol {
+  margin: 12px 0 18px 24px;
+  list-style: disc;
+}
+
+.ojs-prose ol {
+  list-style: decimal;
+}
+
+.ojs-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 0.95rem;
+}
+
+.ojs-prose th,
+.ojs-prose td {
+  border: 1px solid var(--line);
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.ojs-prose th {
+  background: var(--bg);
+  font-weight: 700;
+}
+
+.ojs-prose a {
+  color: var(--blue);
+}
+
+.cmp_form input[type="text"],
+.cmp_form input[type="email"],
+.cmp_form input[type="password"],
+.cmp_form input[type="search"],
+.cmp_form select,
+.cmp_form textarea {
+  width: 100%;
+  max-width: 540px;
+  padding: 12px 16px;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  font-size: 1rem;
+  margin-top: 6px;
+  margin-bottom: 14px;
+}
+
+.cmp_form button[type="submit"],
+.cmp_button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  border: 1.5px solid var(--blue);
+  background: var(--blue);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Header user/nav links on OJS */
+header .user-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+}
+
+header .user-nav a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+header .user-nav a:hover {
+  color: var(--blue);
+}

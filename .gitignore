@@ -1,0 +1,6 @@
+data/scraped_raw.json
+.DS_Store
+Thumbs.db
+*.log
+ojs_db/
+ojs_files/

@@ -1,0 +1,1121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<issues xmlns="http://pkp.sfu.ca" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pkp.sfu.ca native.xsd">
+  <issue published="1" current="1" access_status="1" url_path="v3n2">
+    <issue_identification>
+      <volume>3</volume>
+      <number>2</number>
+      <year>2026</year>
+      <title locale="en_US">September 2026</title>
+    </issue_identification>
+    <date_published>2026-09-01</date_published>
+    <last_modified>2026-09-01</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="0" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en_US">ART</abbrev>
+        <title locale="en_US">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2026-3-2-9">
+        <id type="internal" advice="ignore">2026-3-2-9</id>
+        <publication locale="en_US" version="1" status="3" seq="1" access_status="0" date_published="2026-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.65807/prob.sci.2026.3.2.1</id>
+          <title locale="en_US">A Network Pharmacology-Based Investigation into the Mechanism of Chebulagic Acid in the Treatment of Ulcerative Colitis</title>
+          <abstract locale="en_US">Ulcerative colitis (UC) is characterized by destruction of the intestinal mucosa and changes in the immune system. Expect long term effects. The bioactive ellagitannin CA in Terminalia chebulagic may help fight inflammation and free radicals. Drugs that treat CA and prevent UC were identified by network pharmacology. GO, KEGG pathway enrichment and protein-protein connection networks analysis were done. UC gene discovery started with health and sickness datasets. The nodes of the CA-UC connection network are TNF, IL6, IL1B, PTGS2, NFKB1, and AKT1. Enrichment testing shows CA impacts inflammatory response, cytokine signaling, oxidative stress, and epithelial protection by targeting receptors of NF-kB, TNF, IL-17, MAPK, and PI3K-Akt. Molecular docking tests indicate that California has substantial interaction with important inflammatory proteins. CA improved natural inflammation, immune system alterations and mucosal integrity in UC. Molecular processes explain the therapeutic benefits. “CA Polyphenol of Terminalia may benefit patients with ulcerative colitis. How it works is unknown. Network pharmacology was applied to explore the effect of CA on UC. Similar therapeutic targets were predicted by enrichment analysis, protein-protein interaction networks and CA-UC gene matching. There are proteins in the CA-UC network. They are NFKB1, PTGS2, IL1B, IL6 and TNF . CA can influence pathways such as NF-κB, TNF, MAPK and PI3K-Akt according to GO and KEGG databases. These pathways modulate epithelial repair, oxidative stress responses, immune regulation and inflammatory signaling. CA suppresses inflammation and mucosal dynamics, but more research is required to determine its therapeutic potential in UC.</abstract>
+          <keywords locale="en_US">
+            <keyword>Inflammation</keyword>
+            <keyword>chebulagic acid</keyword>
+            <keyword>ulcerative colitis</keyword>
+            <keyword>the NF-κB pathway</keyword>
+            <keyword>cytokines</keyword>
+            <keyword>and multi-target mechanisms.</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Yogesh</givenname>
+              <familyname locale="en_US">Kumar</familyname>
+              <affiliation locale="en_US">School of Pharmacy, Rungta College of Pharmaceutical Sciences and Research, Rungta International Skills University, Kohka, Bhilai, - 490024, India</affiliation>
+              <email>yogeshkumarsahu1222@gmail.com</email>
+            </author>
+          </authors>
+          <pages>1-15</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2026-3-2-10">
+        <id type="internal" advice="ignore">2026-3-2-10</id>
+        <publication locale="en_US" version="1" status="3" seq="2" access_status="0" date_published="2026-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.65807/prob.sci.2026.3.2.2</id>
+          <title locale="en_US">Comparative Evaluation of Okra Mucilage, Fenugreek Mucilage, and Banana Peel Pectin as Superdisintegrants in Paracetamol Immediate-Release Tablets</title>
+          <abstract locale="en_US">The present investigation aims to carry out a comparative evaluation of okra mucilage, fenugreek seed mucilage and banana peel pectin as natural superdisintegrants in paracetamol immediate release tablets. Crospovidone was used as reference standard. Natural polymers were extracted from fresh okra pods, fenugreek seeds and banana peels by aqueous extraction and alcohol precipitation. Physicochemical properties (pH, swelling index, viscosity and moisture content) were determined. Ten tablet formulations were prepared by direct compression, apart from a reference formulation containing 4% crospovidone. These formulations contained each natural polymer at 2%, 4% and 6% w/w concentrations. The prepared tablets were evaluated for precompression flow properties, weight variation, thickness, hardness, friability, drug content, wetting time, water absorption, disintegration time and in vitro dissolution. Fenugreek mucilage exhibited the highest extraction yield (14.0%), swelling index (10.5) and viscosity (220 mPa·s), followed by okra mucilage and banana peel pectin. Among the natural-polymer based formulations, 4% fenugreek mucilage showed the best performance with 29 seconds wetting time and 45 seconds disintegration time. It also had a drug release of 81% and 97% in 15 and 30 minutes respectively. The formulation containing crospovidone showed relatively faster disintegration and higher initial drug release. Overall, the mucilage of fenugreek showed promising potential as a plant-based superdisintegrant for paracetamol immediate-release tablets especially at 4% w/w concentration. Additional experimentation and statistical analysis are needed to determine its pharmaceutical application.</abstract>
+          <keywords locale="en_US">
+            <keyword>Natural polymer</keyword>
+            <keyword>superdisintegrant</keyword>
+            <keyword>okra mucilage</keyword>
+            <keyword>fenugreek mucilage</keyword>
+            <keyword>banana pectin</keyword>
+            <keyword>paracetamol</keyword>
+            <keyword>immediate-release tablet</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Shiv</givenname>
+              <familyname locale="en_US">Narayan</familyname>
+              <affiliation locale="en_US">Goel Institute of Pharmacy and Sciences, Lucknow, Uttar Pradesh, India - 226028</affiliation>
+              <email>shiv.dydx@gmail.com</email>
+            </author>
+          </authors>
+          <pages>16-24</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2026-3-2-11">
+        <id type="internal" advice="ignore">2026-3-2-11</id>
+        <publication locale="en_US" version="1" status="3" seq="3" access_status="0" date_published="2026-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.65807/prob.sci.2026.3.2.3</id>
+          <title locale="en_US">Development and Pharmaceutical Evaluation of a Caffeine, Niacinamide and Curcumin-Loaded Topical Gel Using Abelmoschus esculentus Mucilage as a Natural Polymer</title>
+          <abstract locale="en_US">Plant-based polymers are studied as alternatives to synthetic gelling agents in topical formulations. The present study was designed to isolate and characterise Abelmoschus esculentus mucilage and to evaluate its applicability as a natural gelling polymer for a topical gel loaded with caffeine, niacinamide and curcumin. The mucilage was extracted from okra pods using aqueous solution and then precipitated with ethanol. Five formulations (F1–F5) were formulated with 1.0–3.0% w/w mucilage and evaluated for pH, viscosity, spreadability, extrudability, washability, and active-ingredient content. In vitro release and preliminary stability were investigated. The yield of the isolated mucilage was 3.70%, and the swelling index was 10.80±0.26. Higher mucilage concentration increased the viscosity and decreased the spreadability and extrudability. Formulation F3 with 2.0% w/w mucilage was selected. It had a pH of 5.76 ± 0.04, a viscosity of 470 ± 9 cP, with assay values of 99.1 ± 0.6%, 99.0 ± 0.7%, and 98.2 ± 0.8% for caffeine, niacinamide, and curcumin, respectively. The cumulative in vitro release was 88%, 84% and 72% respectively after 12 h. No visible phase separation and only minor differences were observed in terms of physicochemical properties and active-ingredient content for the formulation subjected to 90 days of accelerated storage at 40 ± 2 °C and 75 ± 5% relative humidity. The findings support the potential of A. esculentus mucilage as a natural gelling polymer for multi-active topical gels. Further studies are warranted such as rheological, skin permeation, dermatological safety, preservative efficacy and long-term stability.</abstract>
+          <keywords locale="en_US">
+            <keyword>Abelmoschus esculentus</keyword>
+            <keyword>okra mucilage</keyword>
+            <keyword>natural polymer</keyword>
+            <keyword>topical gel</keyword>
+            <keyword>caffeine</keyword>
+            <keyword>niacinamide</keyword>
+            <keyword>curcumin</keyword>
+            <keyword>pharmaceutical excipient</keyword>
+            <keyword>drug delivery</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Archana</givenname>
+              <affiliation locale="en_US">Department of Pharmacy, Saroj Institute of Technology and Management Lucknow, U.P., India- 226002</affiliation>
+              <email>archanak729@gmail.com</email>
+            </author>
+          </authors>
+          <pages>25-34</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2026-3-2-12">
+        <id type="internal" advice="ignore">2026-3-2-12</id>
+        <publication locale="en_US" version="1" status="3" seq="4" access_status="0" date_published="2026-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.65807/prob.sci.2026.3.2.4</id>
+          <title locale="en_US">Development and Pharmaceutical Evaluation of a Sapindus mukorossi Aqueous Extract-Stabilized Topical Emulsion</title>
+          <abstract locale="en_US">Saponins from plants can be used as natural surface-active agents in pharmaceutical emulsions. The current study focused on the development and characterization of topical oil-in-water (O/W) emulsion using aqueous Sapindus mukorossi pericarp extract as a natural surfactant. Aqueous extract was subjected to preliminary phytochemical screening. Five different O/W emulsion formulations (F1–F5) with extract concentrations of 0.5–2.5% w/w were prepared using sesame oil, glycerol, xanthan gum and phenoxyethanol. The homogeneity, pH, viscosity, spreadability and globule size of the formulations were assessed. Physical stability was evaluated by centrifugation, six freeze-thaw cycles and accelerated storage at 40 ± 2 °C/75 ± 5% relative humidity for 90 days. The phytochemical screening showed the presence of saponins, flavonoids, phenolics, tannins, carbohydrates and glycosides. F4 (2.0% w/w extract) showed the lowest mean globule size (7.1 ± 0.9 µm), pH (5.61 ± 0.04), viscosity (3785 ± 86 cP) and spreadability (6.68 ± 0.16 g·cm/s). F4 did not show visible phase separation under centrifugation, freeze–thaw cycling and accelerated storage. However, slight changes in the physicochemical properties and slight darkening were observed during the accelerated storage. The results show that incorporation of S. mukorossi aqueous extract into a topical O/W emulsion is feasible. F4 showed good physicochemical properties and initial physical stability. Further research on dermal safety, long-term stability, preservative efficacy and extract standardization is required.</abstract>
+          <keywords locale="en_US">
+            <keyword>Sapindus mukorossi</keyword>
+            <keyword>soapnut</keyword>
+            <keyword>triterpenoid saponins</keyword>
+            <keyword>topical emulsion</keyword>
+            <keyword>oil-in-water emulsion</keyword>
+            <keyword>natural surface-active material</keyword>
+            <keyword>sesame oil</keyword>
+            <keyword>pharmaceutical excipient</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Nishant</givenname>
+              <familyname locale="en_US">Johri</familyname>
+              <affiliation locale="en_US">a School of Health and Medical Sciences, City St. George’s, University of London b ShriRam College of Pharmacy, National Expressway, Opp: Narrow Gauge Railway Station, Banmore Gwalior, Madhya Pradesh, India-474001</affiliation>
+              <email>sarveshbhargava1988@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Sarvesh</givenname>
+              <familyname locale="en_US">Bhargava</familyname>
+              <affiliation locale="en_US">a School of Health and Medical Sciences, City St. George’s, University of London b ShriRam College of Pharmacy, National Expressway, Opp: Narrow Gauge Railway Station, Banmore Gwalior, Madhya Pradesh, India-474001</affiliation>
+              <email>sarveshbhargava1988@gmail.com</email>
+            </author>
+          </authors>
+          <pages>35-46</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2026-3-2-13">
+        <id type="internal" advice="ignore">2026-3-2-13</id>
+        <publication locale="en_US" version="1" status="3" seq="5" access_status="0" date_published="2026-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.65807/prob.sci.2026.3.2.5</id>
+          <title locale="en_US">Comparative Dissolution Profiles of Paracetamol Immediate-Release Tablets Containing Different Concentrations of Natural Polymers and Crospovidone</title>
+          <abstract locale="en_US">The disintegration and dissolution of immediate-release tablets are influenced by excipient characteristics and formulation composition. Natural polymers have potential pharmaceutical applications; however, their performance requires formulation-specific evaluation. This study aimed to compare the dissolution profiles of paracetamol immediate-release tablets containing different concentrations of neem gum and crospovidone, individually and in combination. Five formulations (F0–F4), each containing 500 mg of paracetamol, were prepared using different concentrations of neem gum (2% and 4%) and crospovidone (2%). The powder blends were evaluated for precompression characteristics, while the prepared tablets were assessed for physical properties, disintegration time, drug content and in vitro dissolution. Dissolution testing was performed using USP Apparatus II in phosphate buffer (pH 5.8) at 37 ± 0.5°C and 50 rpm, with paracetamol quantified by UV spectrophotometry at 243 nm. Crospovidone-containing formulations demonstrated comparatively faster disintegration and higher drug release. Formulation F4 (2% neem gum and 2% crospovidone) exhibited the shortest disintegration time (4.0 ± 0.3 min) and highest drug release at 30 minutes (98.6 ± 1.2%). F3 (2% crospovidone) achieved 96.0 ± 1.8% release, whereas F2 (4% neem gum) showed comparatively lower release (76.0 ± 3.5%). The combination of neem gum and crospovidone demonstrated favourable in vitro performance, suggesting the potential of neem gum as a complementary natural excipient in immediate-release tablet formulations.</abstract>
+          <keywords locale="en_US">
+            <keyword>paracetamol</keyword>
+            <keyword>acetaminophen</keyword>
+            <keyword>immediate-release tablet</keyword>
+            <keyword>dissolution</keyword>
+            <keyword>neem gum</keyword>
+            <keyword>crospovidone</keyword>
+            <keyword>similarity factor</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Karan Kumar</givenname>
+              <familyname locale="en_US">Dharme</familyname>
+              <affiliation locale="en_US">School of Pharmacy, Rungta College of Pharmaceutical Sciences and Research, Rungta International Skills University, Bhilai, India - 490024</affiliation>
+              <email>dharmekaran@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Hina</givenname>
+              <familyname locale="en_US">Sahu</familyname>
+              <affiliation locale="en_US">School of Pharmacy, Rungta College of Pharmaceutical Sciences and Research, Rungta International Skills University, Bhilai, India - 490024</affiliation>
+              <email>dharmekaran@gmail.com</email>
+            </author>
+          </authors>
+          <pages>47-54</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2026-3-2-14">
+        <id type="internal" advice="ignore">2026-3-2-14</id>
+        <publication locale="en_US" version="1" status="3" seq="6" access_status="0" date_published="2026-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.65807/prob.sci.2026.3.2.6</id>
+          <title locale="en_US">Development and Pharmaceutical Evaluation of a Mucoadhesive Buccal Film Using Natural Polymers</title>
+          <abstract locale="en_US">Mucoadhesive buccal films offer a potential approach for local drug delivery by improving formulation retention at the buccal mucosa. The present study aimed to develop and evaluate benzydamine hydrochloride-loaded buccal films using natural mucilages obtained from okra (Abelmoschus esculentus) and fenugreek (Trigonella foenum-graecum). The isolated mucilages were characterized for percentage yield, pH, swelling index, moisture content, and viscosity. Six film formulations were prepared by the solvent-casting method using okra or fenugreek mucilage at concentrations of 2%, 3%, and 4% w/w. The prepared films were evaluated for physicochemical properties, folding endurance, surface pH, drug content, swelling behaviour, mucoadhesive strength, residence time, and in vitro drug release. Release profiles were further analysed using mathematical kinetic models. Fenugreek mucilage exhibited a higher percentage yield (21.6%), swelling index (12.5), and viscosity (1,820 mPa·s) than okra mucilage. Fenugreek-based films showed higher swelling, mucoadhesive strength, and residence time at corresponding polymer concentrations, whereas okra-based films demonstrated higher cumulative drug release. At 6 h, cumulative drug release ranged from 91% for F1 to 75% for F6. The Higuchi model showed the highest coefficient of determination (R² = 0.989–0.994) among the evaluated models, suggesting a substantial contribution of diffusion-associated drug release. Overall, both mucilages demonstrated potential as natural film-forming and mucoadhesive excipients for benzydamine hydrochloride buccal films. Further ex vivo permeation, buccal mucosal safety, and extended stability studies are required to establish their pharmaceutical applicability.</abstract>
+          <keywords locale="en_US">
+            <keyword>buccal film</keyword>
+            <keyword>mucoadhesion</keyword>
+            <keyword>okra mucilage</keyword>
+            <keyword>fenugreek mucilage</keyword>
+            <keyword>benzydamine hydrochloride</keyword>
+            <keyword>solvent casting</keyword>
+            <keyword>natural polymer</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Soumya</givenname>
+              <familyname locale="en_US">Mishra</familyname>
+              <affiliation locale="en_US">Noida Institute of Engineering and Technology (Pharmacy Institute), Greater Noida, 201310, India</affiliation>
+              <email>soumya.mishra1504@gmail.com</email>
+            </author>
+          </authors>
+          <pages>55-64</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+  <issue published="1" current="0" access_status="1" url_path="v3n1">
+    <issue_identification>
+      <volume>3</volume>
+      <number>1</number>
+      <year>2026</year>
+      <title locale="en_US">March 2026</title>
+    </issue_identification>
+    <date_published>2026-03-01</date_published>
+    <last_modified>2026-03-01</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="0" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en_US">ART</abbrev>
+        <title locale="en_US">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2026-3-1-1">
+        <id type="internal" advice="ignore">2026-3-1-1</id>
+        <publication locale="en_US" version="1" status="3" seq="1" access_status="0" date_published="2026-03-01" section_ref="ART">
+          <id type="doi" advice="update">10.65807/prob.sci.2026.3.1.1</id>
+          <title locale="en_US">Anthropometric and Physiological Assessment of Tribal Populations in West Bengal: Gender Differences and Health Implications</title>
+          <abstract locale="en_US">The eastern Indian state of West Bengal is home to a variety of tribes that contribute to the state's cultural, linguistic, and genetic diversity. The aim of this study was to determine gender based differences in the anthropometric and physiological characteristics of the tribal populations in West Bengal and their implications for health and nutrition. This study included 310 participants (150 males, 160 females) from Santhal, Oraon, Munda, and Mahali tribes from seven districts of West Bengal during 2023–2024. Height, weight, waist circumference (WC), and hip circumference (HC) were measured. Indices of Body Mass Index (BMI), Waist-to-Hip Ratio (WHR), and Conicity Index (CI) have been calculated. Physiological parameters including body fat percentage, visceral fat percentage, blood pressure, glucose levels, or resting metabolic rate-have also been measured. Large differences between males and females were obtained in the results. Males had a higher average height (162.93 ± 7.09 cm vs. 153.61 ± 7.49 cm) and weight (61.04 ± 1.82 kg vs. 52.74 ± 1.57 kg) compared to females. BMI values were similar between genders (22.78 ± 3.66 for males and 22.37 ± 0.94 for females). Females exhibited significantly higher body fat percentages (29.84 ± 1.11%) compared to males (23.49 ± 6.23%), whereas males had greater visceral fat (7.30 ± 4.06% vs. 5.34 ± 0.11%). Blood pressure was elevated in males (126.57 ± 14.57 mmHg systolic, 81.70 ± 1.45 mmHg diastolic) compared to females (120.81 ± 5.33 mmHg systolic, 79.91 ± 1.23 mmHg diastolic). Glucose levels, both fasting and postprandial, showed a slightly higher values in males compared to females: 82.58 ± 2.70 mg/dL versus 80.83 ± 1.33 mg/dL fasting levels, and 124.55 ± 11.72 mg/dL versus 119.65 ± 1.03 mg/dL postprandial glucose levels. The findings highlight gender-based disparities in health and nutrition arising from genetic, cultural, and lifestyle factors. The work provides insight into the health status of tribal populations and underscores the imperative and necessity for selective intervention in regard to the emerging health risks in the course of urbanization and socio-economic transitions.</abstract>
+          <keywords locale="en_US">
+            <keyword>Tribal community</keyword>
+            <keyword>fat</keyword>
+            <keyword>glucose</keyword>
+            <keyword>circumference</keyword>
+            <keyword>demography</keyword>
+            <keyword>West Bengal</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Soumya Sinha</givenname>
+              <familyname locale="en_US">Roy</familyname>
+              <affiliation locale="en_US">Post Graduate Department of Physiology, Hooghly Mohsin College, Chinsurah, Hooghly, West Bengal, India – 712103 Department of Zoology, The University of Burdwan, Burdwan, West Bengal, India – 713101 Department of Medical Laboratory Technology, School of Allied Health Sciences, Swami Vivekananda University, West Bengal, India – 700121</affiliation>
+              <email>soumen.microbiology@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Prasenjit</givenname>
+              <familyname locale="en_US">Chaudhuri</familyname>
+              <affiliation locale="en_US">Post Graduate Department of Physiology, Hooghly Mohsin College, Chinsurah, Hooghly, West Bengal, India – 712103 Department of Zoology, The University of Burdwan, Burdwan, West Bengal, India – 713101 Department of Medical Laboratory Technology, School of Allied Health Sciences, Swami Vivekananda University, West Bengal, India – 700121</affiliation>
+              <email>soumen.microbiology@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="3" id="3">
+              <givenname locale="en_US">Soumendranath</givenname>
+              <familyname locale="en_US">Chatterjee</familyname>
+              <affiliation locale="en_US">Post Graduate Department of Physiology, Hooghly Mohsin College, Chinsurah, Hooghly, West Bengal, India – 712103 Department of Zoology, The University of Burdwan, Burdwan, West Bengal, India – 713101 Department of Medical Laboratory Technology, School of Allied Health Sciences, Swami Vivekananda University, West Bengal, India – 700121</affiliation>
+              <email>soumen.microbiology@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="4" id="4">
+              <givenname locale="en_US">Alak Kumar</givenname>
+              <familyname locale="en_US">Syamal</familyname>
+              <affiliation locale="en_US">Post Graduate Department of Physiology, Hooghly Mohsin College, Chinsurah, Hooghly, West Bengal, India – 712103 Department of Zoology, The University of Burdwan, Burdwan, West Bengal, India – 713101 Department of Medical Laboratory Technology, School of Allied Health Sciences, Swami Vivekananda University, West Bengal, India – 700121</affiliation>
+              <email>soumen.microbiology@gmail.com</email>
+            </author>
+          </authors>
+          <pages>1–10</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2026-3-1-2">
+        <id type="internal" advice="ignore">2026-3-1-2</id>
+        <publication locale="en_US" version="1" status="3" seq="2" access_status="0" date_published="2026-03-01" section_ref="ART">
+          <id type="doi" advice="update">10.65807/prob.sci.2026.3.1.2</id>
+          <title locale="en_US">Nanoparticle-Mediated Quercetin Delivery Mitigates Oxidative Stress in Diabetic Neuropathy in Experimental Animals</title>
+          <abstract locale="en_US">Diabetic neuropathy is an ascending neurodegenerative condition of diabetes mellitus, which is heralded by sensory dysfunction, motor disability, and chronic neuropathic pain largely due to oxidative stress and mitochondrial impairment caused by hyperglycemia. Quercetin, a naturally occurring flavonoid, exhibits strong antioxidant and neuroprotective effects; however, its clinical application is limited by its low water solubility, poor bioavailability, and short half-life. The focus of the current study was to formulate and optimise quercetin-loaded polymeric nanoparticles and to investigate their efficacy in the treatment of diabetic neuropathy using an experimental animal model. Nanoparticles of quercetin were prepared by employing the solvent evaporation method, yielding 10 formulations (F1–F10) with different drug: polymer ratios. All-round physicochemical characterisation indicated F5 as an optimised system with a minimum particle size (182.3 ± 4.8 nm), maximum encapsulation efficiency (89.6 ± 2.1%), appropriate zeta potential (−31.7 ± 1.4 mV) and a sustainable in-vitro drug release profile. In-vitro antioxidant tests showed that the free radical activity of F5 was significantly improved compared to that of quercetin. In streptozotocin-induced diabetic rats, F5 significantly improved behavioural changes, suppressed oxidative stress, and restored the endogenous antioxidant defence mechanism and the morphology of the peripheral nerve. Overall, these results suggest that nanoparticle-mediated delivery of quercetin significantly enhances its neuroprotective efficacy and provides a promising treatment for diabetic neuropathy.</abstract>
+          <keywords locale="en_US">
+            <keyword>Diabetic Neuropathy</keyword>
+            <keyword>Quercetin</keyword>
+            <keyword>Nanoparticles</keyword>
+            <keyword>Oxidative stress</keyword>
+            <keyword>Neuroprotection</keyword>
+            <keyword>Antioxidant therapy</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Neha</givenname>
+              <familyname locale="en_US">Yadav</familyname>
+              <affiliation locale="en_US">GD Memorial College of Pharmacy, Jodhpur, Rajasthan – 342001, India School of Pharmacy, Rungta College of Pharmaceutical Sciences and Research, Rungta International Skills University, Bhilai, Chhattisgarh – 490024, India Shri Shankaracharya College of Pharmaceutical Sciences, SSPU, Junwani - 490020, Bhilai, Chhattisgarh, India</affiliation>
+              <email>paragjain1510@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Parag</givenname>
+              <familyname locale="en_US">Jain</familyname>
+              <affiliation locale="en_US">GD Memorial College of Pharmacy, Jodhpur, Rajasthan – 342001, India School of Pharmacy, Rungta College of Pharmaceutical Sciences and Research, Rungta International Skills University, Bhilai, Chhattisgarh – 490024, India Shri Shankaracharya College of Pharmaceutical Sciences, SSPU, Junwani - 490020, Bhilai, Chhattisgarh, India</affiliation>
+              <email>paragjain1510@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="3" id="3">
+              <givenname locale="en_US">Jhakeshwar</givenname>
+              <familyname locale="en_US">Prasad</familyname>
+              <affiliation locale="en_US">GD Memorial College of Pharmacy, Jodhpur, Rajasthan – 342001, India School of Pharmacy, Rungta College of Pharmaceutical Sciences and Research, Rungta International Skills University, Bhilai, Chhattisgarh – 490024, India Shri Shankaracharya College of Pharmaceutical Sciences, SSPU, Junwani - 490020, Bhilai, Chhattisgarh, India</affiliation>
+              <email>paragjain1510@gmail.com</email>
+            </author>
+          </authors>
+          <pages>11–23</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2026-3-1-3">
+        <id type="internal" advice="ignore">2026-3-1-3</id>
+        <publication locale="en_US" version="1" status="3" seq="3" access_status="0" date_published="2026-03-01" section_ref="ART">
+          <id type="doi" advice="update">10.65807/prob.sci.2026.3.1.3</id>
+          <title locale="en_US">Targeting the P2X7–NLRP3 Inflammasome Axis in Obesity: Circadian Regulation of Metabolic Inflammation and Disease Progression</title>
+          <abstract locale="en_US">Obesity has become a significant public health issue in both industrialized and developing nations, growing substantially over recent decades. Emerging evidence supports a central role for the purinergic P2X7 receptor along with the NLRP3 inflammasome as intermediary mediators linking metabolic stress and inflammatory activation. The P2X7 receptor is activated by extracellular ATP, which leads to the increase of reactive oxygen species (ROS) through potassium efflux and mitochondrial malfunction. These events, itself, causes the NLRP3 inflammasome to assemble and secrete pro-inflammatory cytokines like IL-1β and IL-18. Newer studies have recently uncovered that maturating Immune and metabolic pathways can affect the circadian rhythms, whereas the disruption of clock genes potentiates P2X7–NLRP3 signalling thereby accelerating obesity-associated inflammation and disease development. This study signifies the mechanisms underlying circadian regulation of the P2X7–NLRP3 axis, its tissue-specific roles in obesity, and available preclinical and clinical evidence. We further review innovative therapeutics like inflammatory inhibiting targets including inflammasome inhibitors, P2X7 antagonists and chronotherapeutic strategies targeting the obesity as novel therapeutic opportunities.</abstract>
+          <keywords locale="en_US">
+            <keyword>Obesity</keyword>
+            <keyword>Metabolic inflammation</keyword>
+            <keyword>Circadian rhythm</keyword>
+            <keyword>Circadian disturbance</keyword>
+            <keyword>P2X7 receptor</keyword>
+            <keyword>Purinergic signalling</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Sudha</givenname>
+              <familyname locale="en_US">Jumani</familyname>
+              <affiliation locale="en_US">Department of Pharmacology, Columbia Institute of Pharmacy, Columbia Global University, Near Village Tekari, Vidhansabha Road, Raipur – 493111, Chhattisgarh, India</affiliation>
+              <email>sudhajumani@gmail.com</email>
+            </author>
+          </authors>
+          <pages>24-46</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2026-3-1-4">
+        <id type="internal" advice="ignore">2026-3-1-4</id>
+        <publication locale="en_US" version="1" status="3" seq="4" access_status="0" date_published="2026-03-01" section_ref="ART">
+          <id type="doi" advice="update">10.65807/prob.sci.2026.3.1.4</id>
+          <title locale="en_US">CD44-Targeted Hyaluronic Acid Nanoparticles for Triple-Negative Breast Cancer: Recent Advances and Clinical Perspectives</title>
+          <abstract locale="en_US">Triple-negative breast cancer (TNBC) is a tough, heterogeneous subtype of breast cancer characterised by the absence of oestrogen receptor, progesterone receptor and human epidermal growth factor receptor 2 expression, which results in limited therapeutic options and bad clinical outcomes. Several nanomedicine strategies based on the use of hyaluronic acid (HA)-based nanoparticles have attracted a great deal of attention due to their biocompatibility, biodegradability and the intrinsic affinity toward the CD44 receptor expressed in TNBC cells and breast cancer stem cells. They can offer selective drug delivery targeted at tumour cells through CD44, increase enrichment of drugs in the tumour tissue, overcome multi-drug resistance, and modify the tumour microenvironment, providing increased therapeutic efficacy and reduced systemic toxicity. This review summarises the current advances in designing, engineering and therapeutic applications of CD44-targeted hyaluronic acid nanocarrier for triple-negative breast cancer. We also discuss preclinical findings, clinical challenges, and present and future directions for the development of precision nanomedicines designed to improve outcomes for patients with TNBC.</abstract>
+          <keywords locale="en_US">
+            <keyword>Triple-negative breast cancer</keyword>
+            <keyword>CD44</keyword>
+            <keyword>Hyaluronic acid</keyword>
+            <keyword>Nanoparticles</keyword>
+            <keyword>Tumour microenvironment</keyword>
+            <keyword>Nanomedicine</keyword>
+            <keyword>Precision oncology</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Sirajunisa</givenname>
+              <familyname locale="en_US">Talath</familyname>
+              <affiliation locale="en_US">Department of Pharmaceutical Chemistry, RAK College of Pharmacy, RAK Medical and Health Sciences University, Ras Al Khaimah, UAE</affiliation>
+              <email>sirajunisa@rakmhsu.ac.ae</email>
+            </author>
+          </authors>
+          <pages>47–75</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2026-3-1-5">
+        <id type="internal" advice="ignore">2026-3-1-5</id>
+        <publication locale="en_US" version="1" status="3" seq="5" access_status="0" date_published="2026-03-01" section_ref="ART">
+          <id type="doi" advice="update">10.65807/prob.sci.2026.3.1.5</id>
+          <title locale="en_US">Transferrin Receptor-Mediated Nanoparticle Delivery Across the Blood-Brain Barrier for Glioblastoma Therapy</title>
+          <abstract locale="en_US">Glioblastoma (GBM) remains the most aggressive of primary brain tumours, with short patient survival despite improvements in surgical resection, radiotherapeutic and chemotherapeutic strategies. One of the main challenges for therapy is to transport anticancer drugs in a broad spectrum, prevent their premature systemic clearance and avoid harmful effects on the healthy part of tissues or organs, such as the blood-brain barrier (BBB), an important structure that limits therapeutic access to most anticancer drugs at tumour sites. Currently, transferrin receptor (TfR)-mediated transcytosis is one of the most feasible strategies to enhance the delivery of nanoparticles across the blood-brain barrier (BBB) into the brain among methods targeting the brain. These nanocarriers are dual-targeted, as TfR is overexpressed on brain endothelial cells as well as glioblastoma cells, thereby improving drug accumulation while minimising systemic toxicity. This review summarises the biology underlying TfR-mediated transport, recent advances in classes of TfR-targeted nanoparticles (lipid-based, polymeric, inorganic and biomimetic), and their use for the delivery of chemotherapeutics, nucleic acids, and Immunotherapeutics. Furthermore, recent preclinical findings, translation-CSFs and translational challenges for precision nanomedicine are discussed with a particular focus on the ability of TfR-targeted nano formulations to improve treatment efficacy and clinical outcomes in GBM.</abstract>
+          <keywords locale="en_US">
+            <keyword>glioblastoma</keyword>
+            <keyword>blood-brain barrier</keyword>
+            <keyword>transferrin receptor</keyword>
+            <keyword>receptor-mediated transcytosis</keyword>
+            <keyword>nanoparticles</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Laxminarayan</givenname>
+              <affiliation locale="en_US">Sitaram Kashyap College of Pharmacy, Rahod, District Janjgir Champa, Chhattisgarh- 495556, India</affiliation>
+              <email>bhargavlaxami355@gmail.com</email>
+            </author>
+          </authors>
+          <pages>76-103</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+  <issue published="1" current="0" access_status="1" url_path="v2n2">
+    <issue_identification>
+      <volume>2</volume>
+      <number>2</number>
+      <year>2025</year>
+      <title locale="en_US">September 2025</title>
+    </issue_identification>
+    <date_published>2025-09-01</date_published>
+    <last_modified>2025-09-01</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="0" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en_US">ART</abbrev>
+        <title locale="en_US">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2025-2-2-2">
+        <id type="internal" advice="ignore">2025-2-2-2</id>
+        <publication locale="en_US" version="1" status="3" seq="1" access_status="0" date_published="2025-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.17788531</id>
+          <title locale="en_US">Receptor-Level Modulation of Sleep Architecture: The Role of Adenosine, Orexin, and GABAergic Systems in Aging Brains</title>
+          <abstract locale="en_US">Sleep architecture undergoes significant changes with aging, marked by reduced slow-wave sleep, increased fragmentation, and diminished sleep efficiency. These alterations are closely linked to neurochemical shifts in key receptor systems—adenosine, orexin, and GABAergic—that regulate sleep onset, maintenance, and transitions. Understanding receptor-level modulation offers a promising way for targeted interventions in age-related sleep disturbances. This review synthesizes current literature on the roles of adenosine A1/A2A, orexin OX1R/OX2R, and GABA_A receptor subtypes in sleep regulation. It examines age-related changes in receptor expression, signaling pathways, and neurophysiological interactions. Comparative analysis highlights receptor crosstalk and compensatory mechanisms in aging brains, with emphasis on translational and therapeutic implications. Aging is associated with reduced adenosine receptor sensitivity, orexinergic tone decline, and diminished GABAergic inhibition—each contributing to disrupted sleep architecture. Crosstalk among these systems reveals synergistic and antagonistic dynamics that influence sleep-wake stability. Emerging receptor-targeted therapies, including dual orexin receptor antagonists and subtype-selective GABA_A modulators, show promise in improving sleep quality in elderly populations. Non-pharmacological interventions such as neurofeedback and light therapy further support receptor plasticity and circadian alignment. Receptor-level modulation provides a mechanistic framework for understanding sleep deterioration in aging. Targeting adenosine, orexin, and GABAergic systems offers novel strategies to restore sleep architecture and mitigate cognitive and metabolic consequences of sleep disruption. Future research should prioritize personalized receptor profiling and integrative therapeutic approaches to enhance sleep health in older adults.</abstract>
+          <keywords locale="en_US">
+            <keyword>Adenosine receptors</keyword>
+            <keyword>Orexin system</keyword>
+            <keyword>GABAergic signaling</keyword>
+            <keyword>Sleep architecture</keyword>
+            <keyword>Aging brain</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Nikita</givenname>
+              <familyname locale="en_US">Mukherjee</familyname>
+              <affiliation locale="en_US">Department of Physiology, Lenora Institute of Dental Sciences, Rajanagaram, Rajamahendravaram, Andhra Pradesh, India 533101 Department of Physiotherapy, Nopany Institute of Health care Studies, Kolkata, India 700006</affiliation>
+              <email>raychaudhurigargi@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Gargi Ray</givenname>
+              <familyname locale="en_US">Chaudhuri</familyname>
+              <affiliation locale="en_US">Department of Physiology, Lenora Institute of Dental Sciences, Rajanagaram, Rajamahendravaram, Andhra Pradesh, India 533101 Department of Physiotherapy, Nopany Institute of Health care Studies, Kolkata, India 700006</affiliation>
+              <email>raychaudhurigargi@gmail.com</email>
+            </author>
+          </authors>
+          <pages>1–13</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2025-2-2-3">
+        <id type="internal" advice="ignore">2025-2-2-3</id>
+        <publication locale="en_US" version="1" status="3" seq="2" access_status="0" date_published="2025-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.17805920</id>
+          <title locale="en_US">Recent Advancement in Understanding the Interaction Between Probiotics Prebiotics and the Gut Microbiota</title>
+          <abstract locale="en_US">The diverse bacterial community in the human gut regulates numerous aspects of human biology, including metabolism, immunological responses, and brain activity. Dysbiosis, a microbial imbalance, is quickly being interrelated with diseases like diabetes, obesity, IBS, dementia, and inflammatory bowel syndrome. Prebiotics like inulin, FOS, and GOS; Probiotic as Lactobacillus, Bifidobacterium, Saccharomyces boulardii, and Escherichia coli Nissle 1917. The combination of probiotics and prebiotics, namely synbiotics, have the beneficial effects on hepatic dysfunction, gastrointestinal disorders, epithelial barrier function and metabolic syndromes were essential when enhancing metabolic activity, microbial colonization, or survival. Short chain fatty acid (SCFAs) such as acetate, propionate, and butyrate are key metabolites that regulate intestinal barrier function, satiety, cellular energy metabolism, and glucose homeostasis. Preserving the network of good microbes in your stomach can aid your body in absorbing minerals, reducing inflammation, and producing more contain dietary fibers that the body has trouble digesting. Results from clinical trials in both animals and humans suggest that these compounds may have a wide range of beneficial effects, including on GI health, antibiotic-associated diarrhoea, inflammatory bowel disease, insulin sensitivity, mood, and cognition. Advanced delivery technologies, designer formulations, postbiotics, paraprobiotics, next-generation probiotic (Akkermansia muciniphila, Faecalibacterium prausnitzii), and other emerging strategies are further expanding therapeutic potential. Precision-targeted treatment becomes possible as the technology of multi-omics has led the detection of novel microbial pathways, metabolites, as biomarkers. The synergistic effects of probiotics, prebiotics, and gut homeostasis make such treatments an ideal mean of promoting general health. Novel strategies aimed at metabolic, gastrointestinal, neurological, and immune-mediated disorders are currently being developed due to the dynamic view of the probiotics, prebiotics, and synbiotics, which again underlines their profound role in nutrition and health of the gut as well as the whole body.</abstract>
+          <keywords locale="en_US">
+            <keyword>Gut micribiota</keyword>
+            <keyword>SCFAs</keyword>
+            <keyword>Prebiotic</keyword>
+            <keyword>Dysbiosis</keyword>
+            <keyword>Synbiotic</keyword>
+            <keyword>Probiotic</keyword>
+            <keyword>Obesity</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Saleha</givenname>
+              <familyname locale="en_US">Naj</familyname>
+              <affiliation locale="en_US">Department of Science and Technology, Probecell Scientific Pvt. Ltd., Durg, Chhattisgarh, India – 491001 Department of Microbiology, Shri Shankaracharya Mahavidyalaya Junwani, Bhilai, Durg (C.G.), India</affiliation>
+              <email>salehanaj0@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Vaibhavi</givenname>
+              <familyname locale="en_US">Sahare</familyname>
+              <affiliation locale="en_US">Department of Science and Technology, Probecell Scientific Pvt. Ltd., Durg, Chhattisgarh, India – 491001 Department of Microbiology, Shri Shankaracharya Mahavidyalaya Junwani, Bhilai, Durg (C.G.), India</affiliation>
+              <email>salehanaj0@gmail.com</email>
+            </author>
+          </authors>
+          <pages>15–37</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2025-2-2-4">
+        <id type="internal" advice="ignore">2025-2-2-4</id>
+        <publication locale="en_US" version="1" status="3" seq="3" access_status="0" date_published="2025-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.17830647</id>
+          <title locale="en_US">Integrating Clinical Features with Mucosal Biopsy Findings for Precise Diagnosis of Malabsorption Syndromes</title>
+          <abstract locale="en_US">Malabsorption syndromes are a mixed bag of disorders, sharing the common phenotype of nutrient malabsorption and frequently manifesting with similar gastrointestinal and systemic symptoms. Conventional diagnosis based on clinical or histological findings alone can potentially result in misdiagnosis or delayed treatment. A new diagnostic model that uses a combination of clinical features with mucosal biopsy findings offers a more exact and immediate diagnosis. To determine the diagnostic value added to clinical presentation when incorporating mucosal biopsy findings in the distinction and management of a number of malabsorption syndromes. This article is an update of the investigation on clinical, endoscopic and histopathological aspects of malabsorption. It describes plays by biopsy sampling, processing and interpretation as well as disease specific correlations via case-based illustrations. Thus, potential diagnostic tools available in the future including digital pathology, molecular markers and AI-supported discipline of histology are also considered. Integrative approach improves the diagnostic accuracy especially in cases such as celiac disease, tropical sprue, giardiasis and autoimmune enteropathy. Clinical-pathological correlation enhances the severity stratification, assists in determining treatment and clarifies doubtful cases. Multispecialty evaluation further clarifies the diagnosis in complicated presentations. Novel technologies add to the appearance of classic histology, with the predictive and personalized promise that comes along with it. Clinical features and mucosal biopsy interpretation together enhance the accuracy of diagnosis of malabsorption syndrome significantly. Such an integrated strategy promotes individualized care, enables targeted intervention and reflects personalized medicine.</abstract>
+          <keywords locale="en_US">
+            <keyword>Malabsorption</keyword>
+            <keyword>mucosal biopsy</keyword>
+            <keyword>histopathology</keyword>
+            <keyword>clinical correlation</keyword>
+            <keyword>celiac disease</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Chitrakshi</givenname>
+              <familyname locale="en_US">Kansal</familyname>
+              <affiliation locale="en_US">Consultant Pathology, Aastha Diagnostics, Pachpedi Naka, Raipur, Chhattisgarh – 492001, India Consultant Neurology, Ramkrishna Care Hospital, Raipur, Chhattisgarh – 492001, India</affiliation>
+              <email>chitrakshi2193@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Arpit</givenname>
+              <familyname locale="en_US">Agrawal</familyname>
+              <affiliation locale="en_US">Consultant Pathology, Aastha Diagnostics, Pachpedi Naka, Raipur, Chhattisgarh – 492001, India Consultant Neurology, Ramkrishna Care Hospital, Raipur, Chhattisgarh – 492001, India</affiliation>
+              <email>chitrakshi2193@gmail.com</email>
+            </author>
+          </authors>
+          <pages>38–51</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2025-2-2-5">
+        <id type="internal" advice="ignore">2025-2-2-5</id>
+        <publication locale="en_US" version="1" status="3" seq="4" access_status="0" date_published="2025-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.65807/prob.sci.2025.2.2.4</id>
+          <title locale="en_US">Formulation, Characterisation, and Evaluation of Curcumin Nanoparticles in Experimental Models of Alzheimer’s Disease</title>
+          <abstract locale="en_US">Alzheimer's disease (AD) is a neurodegenerative disorder involving the amyloid-β plaque deposition, tau pathology, synaptic dysfunction, and impairment in cognition. Despite years of research, all current treatment modalities are symptomatic rather than effective in preventing disease progression. Curcumin, a natural polyphenol extracted from the plant Curcuma longa, possesses potent antioxidant, anti-inflammatory, and anti-amyloid features, but its therapeutic application is hampered by inadequate aqueous solubility, low permeability across the blood-brain barrier (BBB) and poor systemic bioavailability. The goal of this study is to innovate and evaluate the neuroprotection of curcumin-loaded polymeric nanoparticles in Alzheimer\'s disease experimental models. The particle size of formulation F6 was optimal, the polydispersity index was minimised, the efficiency of encapsulation maximised, and a long-term drug release profile was demonstrated. Pharmacological studies in vivo revealed that curcumin nanoparticles significantly improved cognitive function, compared to free curcumin, as evidenced by Morris’s water maze, Y-maze, and novel object recognition tests. Histopathological examination confirmed a significant reduction in amyloid plaque burden and a preserved neuronal architecture in the nanoparticle-treated group. Conclusion: Curcumin administered via nanoparticles would be an effective multi-targeted therapeutic approach against AD.</abstract>
+          <keywords locale="en_US">
+            <keyword>Alzheimer’s disease</keyword>
+            <keyword>Curcumin</keyword>
+            <keyword>Neuroprotection</keyword>
+            <keyword>Amyloid-β</keyword>
+            <keyword>Nanoparticles</keyword>
+            <keyword>Tau pathology</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Pasrija</givenname>
+              <familyname locale="en_US">Kanika</familyname>
+              <affiliation locale="en_US">Department of Pharmaceutical Sciences, Guru Jambheshwar University of Science and Technology, Hisar, Haryana, India - 125001 Department of Pharmacology, Rungta College of Pharmaceutical Sciences and Research, Bhilai, Chhattisgarh, India – 490024 Department of Pharmacy, Royal College of Pharmacy and Health Sciences, Berhampur, Odisha, India-760002</affiliation>
+              <email>alkarpi55@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Alka</givenname>
+              <familyname locale="en_US">Patel</familyname>
+              <affiliation locale="en_US">Department of Pharmaceutical Sciences, Guru Jambheshwar University of Science and Technology, Hisar, Haryana, India - 125001 Department of Pharmacology, Rungta College of Pharmaceutical Sciences and Research, Bhilai, Chhattisgarh, India – 490024 Department of Pharmacy, Royal College of Pharmacy and Health Sciences, Berhampur, Odisha, India-760002</affiliation>
+              <email>alkarpi55@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="3" id="3">
+              <givenname locale="en_US">Bichitrananda</givenname>
+              <familyname locale="en_US">Tripathy</familyname>
+              <affiliation locale="en_US">Department of Pharmaceutical Sciences, Guru Jambheshwar University of Science and Technology, Hisar, Haryana, India - 125001 Department of Pharmacology, Rungta College of Pharmaceutical Sciences and Research, Bhilai, Chhattisgarh, India – 490024 Department of Pharmacy, Royal College of Pharmacy and Health Sciences, Berhampur, Odisha, India-760002</affiliation>
+              <email>alkarpi55@gmail.com</email>
+            </author>
+          </authors>
+          <pages>52–61</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2025-2-2-6">
+        <id type="internal" advice="ignore">2025-2-2-6</id>
+        <publication locale="en_US" version="1" status="3" seq="5" access_status="0" date_published="2025-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.65807/prob.sci.2025.2.2.5</id>
+          <title locale="en_US">Mitochondrial Crosstalk in Neurodegeneration: Mechanistic Pathways, Quality Control, and Therapeutic Perspectives</title>
+          <abstract locale="en_US">A growing number of people around the world are suffering from neurodegenerative disorders, which cause a slow but steady decline in brain function. Amyotrophic lateral sclerosis (ALS), Alzheimer's disease (AD), Parkinson's disease (PD), Huntington's disease (HD), and Parkinson's disease (HD) all share similar molecular pathologies despite their clinically variable symptoms. Mitochondrial dysfunction is a hallmark of central nervous system neurodegenerative diseases. Impaired communication between mitochondria and other organelles may play a crucial role in neurodegeneration, as has been shown by the development of better technology, more advanced imaging techniques, and animal models. Essential for neuronal survival, this intricate inter-organelle communication network controls inflammatory responses, mitochondrial quality, redox balance, calcium homeostasis, and energy metabolism. Dysregulation of mitochondrial crosstalk is associated with oxidative stress, defective mitophagy, altered calcium metabolism and chronic neuroinflammation that ultimately potentiate neuronal degeneration. This mechanistic dissection reveals the molecular cascades that control mitochondrial talking to nucleus, endoplasmic reticulum (ER), lysosome and immune system signaling in neurodegeneration. Furthermore, it highlights disease-specific alterations in mitochondrial communication as well as new strategy for treating neurodegenerative disorders that aim to intervene with mitochondrial communication networks as possible treatments for disease modification. To better understand the mechanisms underlying neurodegenerative illnesses and to create new therapeutic techniques that target mitochondria, it is important to understand how mitochondria interact inside and between cells.</abstract>
+          <keywords locale="en_US">
+            <keyword>Mitochondria</keyword>
+            <keyword>Neurodegeneration</keyword>
+            <keyword>Mitochondrial Crosstalk</keyword>
+            <keyword>Mitophagy</keyword>
+            <keyword>Oxidative Stress</keyword>
+            <keyword>Calcium Signaling</keyword>
+            <keyword>Neuroinflammation</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Ajay</givenname>
+              <familyname locale="en_US">Sehgal</familyname>
+              <affiliation locale="en_US">OM sterling global University, Hisar, Haryana, India - 125001 Dharamputra College of Pharmacy, Chirana, Sonipat, Haryana, India - 131001 Agrawal Neuro Clinic, Near Bhattar Clinic, Raipur, Chhattisgarh - 492001</affiliation>
+              <email>pankajsharmaattry@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Pankaj</givenname>
+              <familyname locale="en_US">Kumar</familyname>
+              <affiliation locale="en_US">OM sterling global University, Hisar, Haryana, India - 125001 Dharamputra College of Pharmacy, Chirana, Sonipat, Haryana, India - 131001 Agrawal Neuro Clinic, Near Bhattar Clinic, Raipur, Chhattisgarh - 492001</affiliation>
+              <email>pankajsharmaattry@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="3" id="3">
+              <givenname locale="en_US">Aayushi</givenname>
+              <familyname locale="en_US">Singh</familyname>
+              <affiliation locale="en_US">OM sterling global University, Hisar, Haryana, India - 125001 Dharamputra College of Pharmacy, Chirana, Sonipat, Haryana, India - 131001 Agrawal Neuro Clinic, Near Bhattar Clinic, Raipur, Chhattisgarh - 492001</affiliation>
+              <email>pankajsharmaattry@gmail.com</email>
+            </author>
+          </authors>
+          <pages>62-78</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+  <issue published="1" current="0" access_status="1" url_path="v2n1">
+    <issue_identification>
+      <volume>2</volume>
+      <number>1</number>
+      <year>2025</year>
+      <title locale="en_US">March 2025</title>
+    </issue_identification>
+    <date_published>2025-03-01</date_published>
+    <last_modified>2025-03-01</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="0" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en_US">ART</abbrev>
+        <title locale="en_US">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2025-2-1-1">
+        <id type="internal" advice="ignore">2025-2-1-1</id>
+        <publication locale="en_US" version="1" status="3" seq="1" access_status="0" date_published="2025-03-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.14963613</id>
+          <title locale="en_US">Gender Differences in Nutritional Status During Early Adolescence: A Comparative Study in Mohanpur Block, Paschim Medinipur, West Bengal</title>
+          <abstract locale="en_US">The aim of this study is to address the sex differences in nutritional status of rural West Bengal Indian adolescents. In 283 secondary school children (161 girls, 122 boys) of Mohanpur High School, a cross-sectional survey was undertaken. Anthropometric measures such as height, weight, mid-upper arm circumference (MUAC), and BMI-for-age z-scores (BAZ) and height-for-age z-scores (HAZ) were measured. Diet intake was estimated through Household Dietary Diversity Score (HDDS) and Food Consumption Score (FCS). Statistical tests such as t-tests, Mann- Whitney U tests, and chi-square tests were conducted in SPSS 25. Height was not significantly different by gender (p=0.836), nor HAZ (p=0.07). Girls weighed more compared to boys significantly (p=0.0118) and tended to have more BAZ (p=0.001). There were no significant differences in MUAC (p=0.105), HDDS (p=0.276), or FCS (p=0.757). BAZ categorization revealed that 32.8%of the boys were underweight as compared to 16.1% of girls (p=0.004). HAZ classification revealed no significant differences between sexes (p=0.986). These results indicate that adolescent girls and boys have comparable dietary consumption and height development, but differences in weight and BMI may be explained by earlier pubertal development and a tendency toward a more sedentary lifestyle in girls. Additional studies using biochemical markers are suggested to elucidate sex-specific nutritional differences.</abstract>
+          <keywords locale="en_US">
+            <keyword>Adolescents</keyword>
+            <keyword>Nutritional Status</keyword>
+            <keyword>Body Mass Index</keyword>
+            <keyword>Dietary Diversity</keyword>
+            <keyword>Gender Disparities</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Prasenjit</givenname>
+              <familyname locale="en_US">Chaudhuri</familyname>
+              <affiliation locale="en_US">PG Department of Physiology, Hooghly Mohsin College, Chinsurah, West Bengal, 712101, India</affiliation>
+              <email>alaksyamal@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Debanjana</givenname>
+              <familyname locale="en_US">Sen</familyname>
+              <affiliation locale="en_US">PG Department of Physiology, Hooghly Mohsin College, Chinsurah, West Bengal, 712101, India</affiliation>
+              <email>alaksyamal@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="3" id="3">
+              <givenname locale="en_US">Alak Kumar</givenname>
+              <familyname locale="en_US">Syamal</familyname>
+              <affiliation locale="en_US">PG Department of Physiology, Hooghly Mohsin College, Chinsurah, West Bengal, 712101, India</affiliation>
+              <email>alaksyamal@gmail.com</email>
+            </author>
+          </authors>
+          <pages>1–7</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2025-2-1-2">
+        <id type="internal" advice="ignore">2025-2-1-2</id>
+        <publication locale="en_US" version="1" status="3" seq="2" access_status="0" date_published="2025-03-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.15256071</id>
+          <title locale="en_US">Association Between Junk Food Consumption Patterns and The Severity of Premenstrual Syndrome</title>
+          <abstract locale="en_US">Premenstrual syndrome (PMS) and premenstrual dysphoric disorder (PMDD) affect mainly women of reproductive age (15-49 years), characterized by a set of physical and psychological symptoms. The present study aims to determine the interrelationship between the consumption patterns and expenditure on junk food and the severity of PMS among 150 female university students in West Bengal, India. The Premenstrual Symptoms Screening Tool (PSST) was used to evaluate PMS severity, and the participants were categorized into 87 healthy, 46 PMS, and 17 PMDD. Data were collected through a structured questionnaire encompassing food frequency, types of food consumed, timing of junk food intake, and monthly expenditure on junk food. All the statistical analyses were performed in SPSS version 25 using chi-square tests, with a significance level of p≤0.05. No statistical significance was found between the frequency of junk food consumption and the severity of PMS/PMDD. Conversely, monthly expenditure on junk food exhibited a substantial relation with PMS severity (p=0.000). 50% of individuals with PMDD indicated spending more than ₹500 monthly on junk foods, compared to just 8.6% among individuals with lower spending. Henceforth, from the present study, we can conclude that instead of consumption frequency, expenditure on junk food may serve as a potential behavioural indicator of increased risk for PMS and PMDD.</abstract>
+          <keywords locale="en_US">
+            <keyword>Premenstrual Syndrome</keyword>
+            <keyword>Premenstrual Dysphoric Disorder</keyword>
+            <keyword>Premenstrual Symptoms Screening Tool</keyword>
+            <keyword>Statistical Package for Social Science</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Debanjana</givenname>
+              <familyname locale="en_US">Sen</familyname>
+              <affiliation locale="en_US">PG Department of Physiology, Hooghly Mohsin College, Chinsurah, West Bengal, 712101, India</affiliation>
+              <email>alaksyamal@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Prasenjit</givenname>
+              <familyname locale="en_US">Chaudhuri</familyname>
+              <affiliation locale="en_US">PG Department of Physiology, Hooghly Mohsin College, Chinsurah, West Bengal, 712101, India</affiliation>
+              <email>alaksyamal@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="3" id="3">
+              <givenname locale="en_US">Alak Kumar</givenname>
+              <familyname locale="en_US">Syamal*</familyname>
+              <affiliation locale="en_US">PG Department of Physiology, Hooghly Mohsin College, Chinsurah, West Bengal, 712101, India</affiliation>
+              <email>alaksyamal@gmail.com</email>
+            </author>
+          </authors>
+          <pages>8–12</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2025-2-1-4">
+        <id type="internal" advice="ignore">2025-2-1-4</id>
+        <publication locale="en_US" version="1" status="3" seq="3" access_status="0" date_published="2025-03-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.16015866</id>
+          <title locale="en_US">Bilayer Tablets in Controlled Drug Delivery: A Comprehensive Review of Modern Formulation Strategies</title>
+          <abstract locale="en_US">Current drug delivery systems are based on the idea that the medication should be delivered precise time frame to achieve a therapeutic impact and then released in a controlled manner to keep that effect going for a long time. This review article aims to present the deepest knowledge about bilayer tablet technology, which is a new system of drug delivery. The bilayer tablet method has shown promising results in the management of inflammatory disorders, cardiovascular disease, and diabetes. To effectively treat an illness, bilayer tablets integrate two or more pharmaceuticals, which can be either the same or different, into a single dosage form. This review aims to shed light on the difficulties encountered while making bilayer tablets and to offer suggestions for overcoming these difficulties. This review article aims to shed light on a number of contemporary characterization techniques for bilayer tablet technology and their respective methods to parameter analysis. This review is novel in describing the recent technological advances in bilayer tablet development, such as floating drug delivery systems, mucoadhesive methods, and programmable release systems. In this review, critical manufacturing process issues, such as interfacial bonding problems, are emphasized and potential solutions for achieving mechanical and functional stability could be offered. Moreover, new methods and instrumentation for bilayer tablet characterization are advanced to maximize their therapeutic benefits.</abstract>
+          <keywords locale="en_US">
+            <keyword>Dissolution</keyword>
+            <keyword>bilayer tablet</keyword>
+            <keyword>controlled release</keyword>
+            <keyword>bioavailability</keyword>
+            <keyword>incompatibility</keyword>
+            <keyword>drug delivery</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Smita</givenname>
+              <familyname locale="en_US">Singh</familyname>
+              <affiliation locale="en_US">a Department of Pharmacy, Dr. K. N. Modi Institute of Pharmaceutical Education and Research, Old textile mill compound, Modinagar, Ghaziabad b Department of Pharmacy, Swami Vivekanand Subharti University, Meerut, Uttar Pradesh, India c Department of Biotechnology, GLA University, Mathura, Uttar Pradesh, India d Department of Pharmacy, IIMT College of Medical Sciences, IIMT University, Ganga Nagar, Meerut e Department of Pharmacy, KIET School of Pharmacy, KIET Group of Institutions, Ghaziabad, Uttar Pradesh, India f Department of Pharmacy, Kalka Institute for Research and Advanced Studies, Meerut, Uttar Pradesh, India</affiliation>
+              <email>pranjal.pharmacy@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Kunal</givenname>
+              <familyname locale="en_US">Arora</familyname>
+              <affiliation locale="en_US">a Department of Pharmacy, Dr. K. N. Modi Institute of Pharmaceutical Education and Research, Old textile mill compound, Modinagar, Ghaziabad b Department of Pharmacy, Swami Vivekanand Subharti University, Meerut, Uttar Pradesh, India c Department of Biotechnology, GLA University, Mathura, Uttar Pradesh, India d Department of Pharmacy, IIMT College of Medical Sciences, IIMT University, Ganga Nagar, Meerut e Department of Pharmacy, KIET School of Pharmacy, KIET Group of Institutions, Ghaziabad, Uttar Pradesh, India f Department of Pharmacy, Kalka Institute for Research and Advanced Studies, Meerut, Uttar Pradesh, India</affiliation>
+              <email>pranjal.pharmacy@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="3" id="3">
+              <givenname locale="en_US">Vishal</givenname>
+              <familyname locale="en_US">Khandelwal</familyname>
+              <affiliation locale="en_US">a Department of Pharmacy, Dr. K. N. Modi Institute of Pharmaceutical Education and Research, Old textile mill compound, Modinagar, Ghaziabad b Department of Pharmacy, Swami Vivekanand Subharti University, Meerut, Uttar Pradesh, India c Department of Biotechnology, GLA University, Mathura, Uttar Pradesh, India d Department of Pharmacy, IIMT College of Medical Sciences, IIMT University, Ganga Nagar, Meerut e Department of Pharmacy, KIET School of Pharmacy, KIET Group of Institutions, Ghaziabad, Uttar Pradesh, India f Department of Pharmacy, Kalka Institute for Research and Advanced Studies, Meerut, Uttar Pradesh, India</affiliation>
+              <email>pranjal.pharmacy@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="4" id="4">
+              <givenname locale="en_US">Mukesh</givenname>
+              <familyname locale="en_US">Kumar</familyname>
+              <affiliation locale="en_US">a Department of Pharmacy, Dr. K. N. Modi Institute of Pharmaceutical Education and Research, Old textile mill compound, Modinagar, Ghaziabad b Department of Pharmacy, Swami Vivekanand Subharti University, Meerut, Uttar Pradesh, India c Department of Biotechnology, GLA University, Mathura, Uttar Pradesh, India d Department of Pharmacy, IIMT College of Medical Sciences, IIMT University, Ganga Nagar, Meerut e Department of Pharmacy, KIET School of Pharmacy, KIET Group of Institutions, Ghaziabad, Uttar Pradesh, India f Department of Pharmacy, Kalka Institute for Research and Advanced Studies, Meerut, Uttar Pradesh, India</affiliation>
+              <email>pranjal.pharmacy@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="5" id="5">
+              <givenname locale="en_US">Kapil</givenname>
+              <familyname locale="en_US">Sachan</familyname>
+              <affiliation locale="en_US">a Department of Pharmacy, Dr. K. N. Modi Institute of Pharmaceutical Education and Research, Old textile mill compound, Modinagar, Ghaziabad b Department of Pharmacy, Swami Vivekanand Subharti University, Meerut, Uttar Pradesh, India c Department of Biotechnology, GLA University, Mathura, Uttar Pradesh, India d Department of Pharmacy, IIMT College of Medical Sciences, IIMT University, Ganga Nagar, Meerut e Department of Pharmacy, KIET School of Pharmacy, KIET Group of Institutions, Ghaziabad, Uttar Pradesh, India f Department of Pharmacy, Kalka Institute for Research and Advanced Studies, Meerut, Uttar Pradesh, India</affiliation>
+              <email>pranjal.pharmacy@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="6" id="6">
+              <givenname locale="en_US">Pranjal Kumar</givenname>
+              <familyname locale="en_US">Singh</familyname>
+              <affiliation locale="en_US">a Department of Pharmacy, Dr. K. N. Modi Institute of Pharmaceutical Education and Research, Old textile mill compound, Modinagar, Ghaziabad b Department of Pharmacy, Swami Vivekanand Subharti University, Meerut, Uttar Pradesh, India c Department of Biotechnology, GLA University, Mathura, Uttar Pradesh, India d Department of Pharmacy, IIMT College of Medical Sciences, IIMT University, Ganga Nagar, Meerut e Department of Pharmacy, KIET School of Pharmacy, KIET Group of Institutions, Ghaziabad, Uttar Pradesh, India f Department of Pharmacy, Kalka Institute for Research and Advanced Studies, Meerut, Uttar Pradesh, India</affiliation>
+              <email>pranjal.pharmacy@gmail.com</email>
+            </author>
+          </authors>
+          <pages>20–32</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2025-2-1-3">
+        <id type="internal" advice="ignore">2025-2-1-3</id>
+        <publication locale="en_US" version="1" status="3" seq="4" access_status="0" date_published="2025-03-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.15617584</id>
+          <title locale="en_US">Recent Progress on Acrylamide-Induced Programmed Cell Death (PCD) in Safety Drug Development</title>
+          <abstract locale="en_US">Acrylamide is a chemical generated in food upon heat cooking and used in industry. It is a key concern for health due to potential toxicity. In this review, recent advances on the clarification of acrylamide-induced programmed cell death (PCD) and implications for drug safety development are presented. PCD, including apoptosis, is a central feature in cellular homeostasis maintenance but deregulation with the process is involved in cancer and neurodegenerative disease pathogenesis. Acrylamide triggers PCD through complicated mechanisms depending on DNA damage, oxidative stress, and induction of various cell pathways such as apoptosis and autophagy. In addition, the PCD-inducing and genotoxic properties of acrylamide make it an ideal system to use in testing drug safety and identifying possible risks for new drug candidates. By the determination of molecular mechanisms of acrylamide-induced toxicity, researchers would like to improve preclinical safety testing assays and improve drug development strategies. The research is important for public health and the pharmaceutical industry and provides information on safer drug design, particularly avoiding organ-specific toxicities and choosing better drugs. Despite challenges, further studies on acrylamide-induced PCD are crucial in optimizing safety tests and developing biomarkers for toxicological assessment.</abstract>
+          <keywords locale="en_US">
+            <keyword>Programmed cell death</keyword>
+            <keyword>toxicity</keyword>
+            <keyword>livery injury</keyword>
+            <keyword>apoptosis</keyword>
+            <keyword>drug safety</keyword>
+            <keyword>acrylamide</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Trilochan</givenname>
+              <familyname locale="en_US">Satapathy</familyname>
+              <affiliation locale="en_US">Department of Pharmacology, Columbia Institute of Pharmacy, Vill-Tekari, Near Vidhansabha, Raipur, Chhattisgarh, India - 493111</affiliation>
+              <email>drtsatapathy@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Shiv Kumar</givenname>
+              <familyname locale="en_US">Bhardwaj</familyname>
+              <affiliation locale="en_US">Department of Pharmacology, Columbia Institute of Pharmacy, Vill-Tekari, Near Vidhansabha, Raipur, Chhattisgarh, India - 493111</affiliation>
+              <email>drtsatapathy@gmail.com</email>
+            </author>
+          </authors>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2025-2-1-5">
+        <id type="internal" advice="ignore">2025-2-1-5</id>
+        <publication locale="en_US" version="1" status="3" seq="5" access_status="0" date_published="2025-03-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.16929264</id>
+          <title locale="en_US">Sustainable Approaches to Heavy Metal Remediation in Aquatic Systems: Challenges and Innovations</title>
+          <abstract locale="en_US">The heavy metals released into aquatic ecosystems from industrial waste sites are both persistent and toxic and have the potential to accumulate in food webs up to humans, which could lead to serious environmental problems as well as human health hazards. The objective of this review is to critically evaluate the sources, speciation, environmental behavior, and toxicological impacts of heavy metals in aquatic ecosystems, with a focus on their bioavailability, bioaccumulation, and associated health risks. In this review, we present a review that discuss multidisciplinary literature on heavy metal pollution of water systems, combining the knowledge across environmental sciences, toxicology and public health studies. The main metals were categorized according to their sources and pathways as follows: natural and anthropogenic routes, were used in the quantitative risk assessment integrated with available physicochemical and toxicological properties. Environmental behavior and toxicology profiles of heavy metals are wide-ranging. High degree of bioaccumulation potential and long-term persistence were found in quantities of cadmium, mercury and chromium. Although very essential, zinc and copper can be toxic at high concentrations. These pollutants get concentrated in the tissue of aquatic organisms, where it continues to bioaccumulate and biomagnified throughout the food web, thereby affecting a broad range of other animals over extended periods. These approaches like membrane filtration, biosorption, phytoremediation and nanotechnology are promising in conjunction with pollution indices coupled with risk assessment models. The complex relationship between heavy metal speciation, environmental factors and biological uptake illustrates the difficulty of understanding aquatic contamination.</abstract>
+          <keywords locale="en_US">
+            <keyword>Heavy metals</keyword>
+            <keyword>Aquatic ecosystems</keyword>
+            <keyword>Bioaccumulation</keyword>
+            <keyword>Toxicology</keyword>
+            <keyword>Remediation</keyword>
+            <keyword>Nanotechnology</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Sanjay Kumar</givenname>
+              <familyname locale="en_US">Jain</familyname>
+              <affiliation locale="en_US">1 Department of Chemistry, Govt. Rajmohini Devi Girls PG College Ambikapur, Dist. Sarguja (C.G.), India – 497001 2 Department of Zoology, Shri Shankaracharya Mahavidyalaya,Junwani,Bhilai (C.G.), India – 490020 3 Department of Microbiology, Kalinga University, Naya Raipur, Raipur, (C.G.), India – 492101</affiliation>
+              <email>jainsk77@yahoo.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Sonia</givenname>
+              <familyname locale="en_US">Bajaj</familyname>
+              <affiliation locale="en_US">1 Department of Chemistry, Govt. Rajmohini Devi Girls PG College Ambikapur, Dist. Sarguja (C.G.), India – 497001 2 Department of Zoology, Shri Shankaracharya Mahavidyalaya,Junwani,Bhilai (C.G.), India – 490020 3 Department of Microbiology, Kalinga University, Naya Raipur, Raipur, (C.G.), India – 492101</affiliation>
+              <email>jainsk77@yahoo.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="3" id="3">
+              <givenname locale="en_US">Priyambada</givenname>
+              <familyname locale="en_US">Singh</familyname>
+              <affiliation locale="en_US">1 Department of Chemistry, Govt. Rajmohini Devi Girls PG College Ambikapur, Dist. Sarguja (C.G.), India – 497001 2 Department of Zoology, Shri Shankaracharya Mahavidyalaya,Junwani,Bhilai (C.G.), India – 490020 3 Department of Microbiology, Kalinga University, Naya Raipur, Raipur, (C.G.), India – 492101</affiliation>
+              <email>jainsk77@yahoo.com</email>
+            </author>
+          </authors>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+  <issue published="1" current="0" access_status="1" url_path="v1n2">
+    <issue_identification>
+      <volume>1</volume>
+      <number>2</number>
+      <year>2024</year>
+      <title locale="en_US">September 2024</title>
+    </issue_identification>
+    <date_published>2024-09-01</date_published>
+    <last_modified>2024-09-01</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="0" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en_US">ART</abbrev>
+        <title locale="en_US">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2024-1-2-1">
+        <id type="internal" advice="ignore">2024-1-2-1</id>
+        <publication locale="en_US" version="1" status="3" seq="1" access_status="0" date_published="2024-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.13767525</id>
+          <title locale="en_US">Recent Advancement in Drug Development for Intranasal Drug Delivery System</title>
+          <abstract locale="en_US">A growing number of researchers are interested in exploring the possibility of nasal medication delivery as an alternate route of administration for vaccines and biomolecules like proteins, peptides, and non-peptide pills. As a legitimate method of treatment, intranasal therapy has gained acceptance within the ayurvedic medical system. Medications that undergo substantial degradation in the gastrointestinal tract or are metabolised by the first pass effect in the liver when taken orally are often more stable when administered via the nasal route. A long-term alternative to parenteral therapy, the nasal route has its uses in both acute and chronic settings. The nasal mucosa is very permeable and has a high vascularization rate, which allows for quick absorption and action beginning. Since the medication enters the systemic circulation straight from the nasal route, it is not only useful for local treatments but also for systemic therapy. When administering tiny molecules via the nasal route, absorption is good; when administering large molecules, absorption promoters can improve absorption even further. This article provides a high-level summary of intranasal medication administration, covering topics such as methods to increase bioavailability and elements influencing nasal absorption.</abstract>
+          <keywords locale="en_US">
+            <keyword>Intranasal drug delivery</keyword>
+            <keyword>Bioavailability</keyword>
+            <keyword>Permeation enhancers</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">M. Kranti Kumar</givenname>
+              <familyname locale="en_US">a</familyname>
+              <affiliation locale="en_US">a Department of Pharmacy, Bharti Vishwavidyalaya Durg Chhattisgarh – 491001 b Pharmacy, (UTD) Sant Gahira Guru Vishwavidyalaya Sarguja Ambikapur, Chhattisgarh - 497001 c Department of Pharmacy, Shri Shankaracharya Institute of Pharmaceutical Sciences and Research, Shri Shankaracharya Professional University, Bhilai, Chhattisgarh</affiliation>
+              <email>mkrantikumar13@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Khemkaran Ahirwar</givenname>
+              <familyname locale="en_US">b</familyname>
+              <affiliation locale="en_US">a Department of Pharmacy, Bharti Vishwavidyalaya Durg Chhattisgarh – 491001 b Pharmacy, (UTD) Sant Gahira Guru Vishwavidyalaya Sarguja Ambikapur, Chhattisgarh - 497001 c Department of Pharmacy, Shri Shankaracharya Institute of Pharmaceutical Sciences and Research, Shri Shankaracharya Professional University, Bhilai, Chhattisgarh</affiliation>
+              <email>mkrantikumar13@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="3" id="3">
+              <givenname locale="en_US">Sheetal Mishra</givenname>
+              <familyname locale="en_US">c</familyname>
+              <affiliation locale="en_US">a Department of Pharmacy, Bharti Vishwavidyalaya Durg Chhattisgarh – 491001 b Pharmacy, (UTD) Sant Gahira Guru Vishwavidyalaya Sarguja Ambikapur, Chhattisgarh - 497001 c Department of Pharmacy, Shri Shankaracharya Institute of Pharmaceutical Sciences and Research, Shri Shankaracharya Professional University, Bhilai, Chhattisgarh</affiliation>
+              <email>mkrantikumar13@gmail.com</email>
+            </author>
+          </authors>
+          <pages>1-19</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2024-1-2-2">
+        <id type="internal" advice="ignore">2024-1-2-2</id>
+        <publication locale="en_US" version="1" status="3" seq="2" access_status="0" date_published="2024-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.14634105</id>
+          <title locale="en_US">Management and Treatment of SARS-CoV-induced thrombotic events</title>
+          <abstract locale="en_US">Many thrombotic events have been related to Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2), complicating clinical management of COVID-19 patients. This article details the biology, diagnosis, and therapy of the complex SARS-CoV-2-thrombotic illness relationship. This article begins by investigating how SARS-CoV-2 produces hypercoagulability. It explains how viral spike proteins produce endothelial dysfunction, coagulation cascade, and microvascular and macrovascular thrombi. Virus-induced systemic inflammation increases thrombotic risks by dysregulating the immune system and secreting cytokines. This article delves into the epidemiology of COVID-19 thrombotic events, examining data from clinical trials and observational research that explains rates of occurrence, risk factors, and outcomes. This finding highlights the fact that thrombotic problems can manifest differently in various patient groups, such as those with preexisting conditions, those in need of critical care, and those experiencing the long-term effects of SARS-CoV-2 infection. Thrombotic event management with concurrent COVID-19 therapies, including antiviral medications and immunomodulatory medicines, is also covered in the article. It discusses the interplay between these treatments and anticoagulation therapy, providing insights into optimizing management strategies to minimize both thrombotic and bleeding complications. Finally, the article emphasizes the need for ongoing research to further elucidate the mechanisms of SARS-CoV-2-induced thrombosis and to refine therapeutic strategies. It advocates for a multidisciplinary approach to managing thrombotic events, incorporating insights from infectious disease specialists, hematologists, and intensivists to improve patient outcomes.</abstract>
+          <keywords locale="en_US">
+            <keyword>Covid-19</keyword>
+            <keyword>SARS</keyword>
+            <keyword>thrombotic events</keyword>
+            <keyword>infection</keyword>
+            <keyword>immunomodulatory agents</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Sirajunisa Talath</givenname>
+              <familyname locale="en_US">a</familyname>
+              <affiliation locale="en_US">a Department of Pharmaceutical Chemistry, RAK Medical and Health Sciences University, Ras Al Khaimah, 11172, United Arab Emirates (UAE) b All India Institute of Medical Sciences, Mangalagiri- 522503 (A.P.) c Department of Emergency Medicine, K D Medical College, Hospital and Research Center, Mathura, Uttar Pradesh, 281406</affiliation>
+              <email>sirajunisa@rakmhsu.ac.ae</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Afreen Begum Hasansab Itagi</givenname>
+              <familyname locale="en_US">b</familyname>
+              <affiliation locale="en_US">a Department of Pharmaceutical Chemistry, RAK Medical and Health Sciences University, Ras Al Khaimah, 11172, United Arab Emirates (UAE) b All India Institute of Medical Sciences, Mangalagiri- 522503 (A.P.) c Department of Emergency Medicine, K D Medical College, Hospital and Research Center, Mathura, Uttar Pradesh, 281406</affiliation>
+              <email>sirajunisa@rakmhsu.ac.ae</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="3" id="3">
+              <givenname locale="en_US">Naziya Hamid</givenname>
+              <familyname locale="en_US">c</familyname>
+              <affiliation locale="en_US">a Department of Pharmaceutical Chemistry, RAK Medical and Health Sciences University, Ras Al Khaimah, 11172, United Arab Emirates (UAE) b All India Institute of Medical Sciences, Mangalagiri- 522503 (A.P.) c Department of Emergency Medicine, K D Medical College, Hospital and Research Center, Mathura, Uttar Pradesh, 281406</affiliation>
+              <email>sirajunisa@rakmhsu.ac.ae</email>
+            </author>
+          </authors>
+          <pages>20–39</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2024-1-2-4">
+        <id type="internal" advice="ignore">2024-1-2-4</id>
+        <publication locale="en_US" version="1" status="3" seq="3" access_status="0" date_published="2024-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.14634757</id>
+          <title locale="en_US">Development of HPTLC Fingerprint of Curcuma longa Collected from Different Geographical Locations of Chhattisgarh for Quantification of Curcumin</title>
+          <abstract locale="en_US">This paper concerns the development of an HPTLC fingerprint of rhizomes from Curcuma longa collected from geographically different parts of Chhattisgarh, India. The goal was to measure curcuminoids, the major bioactive components of turmeric, and determine the extent of variation within samples obtained from different locales. Samples were taken directly from rhizomes with ethanol and more polar solvents of increasing polarity via Soxhlet apparatus. Comparison was made on a standard curve of curcumin. Plates of silica gel 60F254 served as the stationary phase while using the mobile phase being chloroform:methanol v/v at the ratio 95:5. The samples were spotted using Camag Linomat V applicator and scanned densitometrically at 425 nm to detect curcuminoids such as curcumin, demethoxycurcumin (DMC), and bisdemethoxycurcumin (BDMC). The mobile phase delivered sharp, symmetric peaks thus assuring quantity. The results indicated significant variation in curcuminoid content among the turmeric samples, thus implying a strong influence of geographical origin on the phytochemical composition of Curcuma longa. Such findings thus underpin the requirement for location-specific standardization for ensuring consistent therapeutic efficacy. Additionally, the study proves the efficiency of HPTLC as a robust, precise, and cost-effective method for curcuminoid profiling. The efforts of this research toward the standardization of turmeric quality, by linking variability in the phytochemicals to geographic sources, indicate its potential implications for therapeutic applications. The developed HPTLC fingerprint is a reliable tool for quality control, allowing the pharmaceutical and nutraceutical industries to ensure that efficacy and safety are achieved in their products.</abstract>
+          <keywords locale="en_US">
+            <keyword>HPTLC</keyword>
+            <keyword>Curcumin</keyword>
+            <keyword>Chhattisgarh</keyword>
+            <keyword>Demethoxycurcumin</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Akanksha Jain</givenname>
+              <familyname locale="en_US">a</familyname>
+              <affiliation locale="en_US">a Department of Biotechnology, Bharti Vishvidyalaya, Durg, Chhattisgarh - 491001 b Department of Science, Shri Shankaracharya Mahavidyalaya, Junwani, Bhilai, Chhattisgarh - 490020</affiliation>
+              <email>akankshanakhat@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">BN Tiwary</givenname>
+              <familyname locale="en_US">a</familyname>
+              <affiliation locale="en_US">a Department of Biotechnology, Bharti Vishvidyalaya, Durg, Chhattisgarh - 491001 b Department of Science, Shri Shankaracharya Mahavidyalaya, Junwani, Bhilai, Chhattisgarh - 490020</affiliation>
+              <email>akankshanakhat@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="3" id="3">
+              <givenname locale="en_US">Sonia Bajaj</givenname>
+              <familyname locale="en_US">b</familyname>
+              <affiliation locale="en_US">a Department of Biotechnology, Bharti Vishvidyalaya, Durg, Chhattisgarh - 491001 b Department of Science, Shri Shankaracharya Mahavidyalaya, Junwani, Bhilai, Chhattisgarh - 490020</affiliation>
+              <email>akankshanakhat@gmail.com</email>
+            </author>
+          </authors>
+          <pages>40–45</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2024-1-2-6">
+        <id type="internal" advice="ignore">2024-1-2-6</id>
+        <publication locale="en_US" version="1" status="3" seq="4" access_status="0" date_published="2024-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.14635348</id>
+          <title locale="en_US">Understanding Gut Microbiota and Antibiotics Complex Interplay and Clinical Implications</title>
+          <abstract locale="en_US">Gut microbiota, or the dynamic collective of microbial populations in the human gastrointestinal tract, plays a central role in health and disease in humans. It modulates metabolic functions, immunity, and gut-brain interplays. As antibiotics are perceived as being necessary in fighting bacterial infections, they can dramatically modify the gut microbiota. This review addresses the complicated interactions between antibiotics and the gut microbiota and considers mechanisms, effects, and possible mitigative strategies. Antibiotics, especially broad-spectrum variants, eliminate both pathogenic and commensal bacteria, leading to a state of dysbiosis. Dysbiosis is associated with several short- and long-term health effects, including metabolic disorders, immune dysfunction, gastrointestinal diseases, and even neurological conditions. Effects vary dose and type depending on the nature of the antibiotic, treatment time, and human microbiome individual composition. Recovery of the gut microbiota from antibiotic exposure can be variable in some cases since some species resist while others remain depleted forever. Such an imbalance may predispose individuals to opportunistic infections and chronic conditions. There is growing evidence of the need to preserve the health of microbiota during antibiotic therapy. There are strategies that counterbalance the harmful impact of antibiotics, such as the use of probiotics, prebiotics, and fecal microbiota transplantation (FMT). Advances in personalized medicine now hold new promises for tailored antibiotic treatment aimed at minimizing gut microbiome. In addition, diagnostics and therapeutics emerge based on microbiomes that seek to restore balance with microbes. This review underlines the necessity to adopt antibiotic use cautiously and research microbiota-preserving interventions further. Only through an appreciation of the intricate dynamics between antibiotics and gut microbiota can therapeutic efficacy coupled with unintended health risks be minimized. Maintaining a balance between effective infection control and preservation of the health of microbiota is a significant challenge and opportunity in modern medicine.</abstract>
+          <keywords locale="en_US">
+            <keyword>Gut Microbiota</keyword>
+            <keyword>Antibiotics</keyword>
+            <keyword>Dysbiosis</keyword>
+            <keyword>Microbial Diversity</keyword>
+            <keyword>Probiotics</keyword>
+            <keyword>Fecal Microbiota Transplantation (FMT)</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Muhammad Manjurul Karim</givenname>
+              <familyname locale="en_US">a</familyname>
+              <affiliation locale="en_US">a Department of Microbiology, University of Dhaka, Dhaka-1000, Bangladesh b Department of Pharmacology, Amity Institute of Pharmacy, Amity University, Lucknow, Uttar Pradesh - 226010, India c Department of Pharmaceutics, Columbia Institute of Pharmacy, Raipur, Chhattisgarh – 493111, India d Department of Pharmaceutics, Shri Shankaracharya Institute of Pharmaceutical Sciences and Research (Shri Shankaracharya Professional University), Bhilai, India</affiliation>
+              <email>manjur@du.ac.bd</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Shravan Paswan</givenname>
+              <familyname locale="en_US">b</familyname>
+              <affiliation locale="en_US">a Department of Microbiology, University of Dhaka, Dhaka-1000, Bangladesh b Department of Pharmacology, Amity Institute of Pharmacy, Amity University, Lucknow, Uttar Pradesh - 226010, India c Department of Pharmaceutics, Columbia Institute of Pharmacy, Raipur, Chhattisgarh – 493111, India d Department of Pharmaceutics, Shri Shankaracharya Institute of Pharmaceutical Sciences and Research (Shri Shankaracharya Professional University), Bhilai, India</affiliation>
+              <email>manjur@du.ac.bd</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="3" id="3">
+              <givenname locale="en_US">Monika Bhairam</givenname>
+              <familyname locale="en_US">c</familyname>
+              <affiliation locale="en_US">a Department of Microbiology, University of Dhaka, Dhaka-1000, Bangladesh b Department of Pharmacology, Amity Institute of Pharmacy, Amity University, Lucknow, Uttar Pradesh - 226010, India c Department of Pharmaceutics, Columbia Institute of Pharmacy, Raipur, Chhattisgarh – 493111, India d Department of Pharmaceutics, Shri Shankaracharya Institute of Pharmaceutical Sciences and Research (Shri Shankaracharya Professional University), Bhilai, India</affiliation>
+              <email>manjur@du.ac.bd</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="4" id="4">
+              <givenname locale="en_US">Sheetal Mishra</givenname>
+              <familyname locale="en_US">d</familyname>
+              <affiliation locale="en_US">a Department of Microbiology, University of Dhaka, Dhaka-1000, Bangladesh b Department of Pharmacology, Amity Institute of Pharmacy, Amity University, Lucknow, Uttar Pradesh - 226010, India c Department of Pharmaceutics, Columbia Institute of Pharmacy, Raipur, Chhattisgarh – 493111, India d Department of Pharmaceutics, Shri Shankaracharya Institute of Pharmaceutical Sciences and Research (Shri Shankaracharya Professional University), Bhilai, India</affiliation>
+              <email>manjur@du.ac.bd</email>
+            </author>
+          </authors>
+          <pages>46–57</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2024-1-2-8">
+        <id type="internal" advice="ignore">2024-1-2-8</id>
+        <publication locale="en_US" version="1" status="3" seq="5" access_status="0" date_published="2024-09-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.14640610</id>
+          <title locale="en_US">Evaluation of Antibacterial Activity of Silver Nanoparticle Loaded Curcuma Extract Collected from Sarguja District of Chhattisgarh</title>
+          <abstract locale="en_US">The antibacterial potential of silver nanoparticle-loaded extracts and crude extract from three Curcuma species (C. longa, C. caesia, and C. aromatica), collected from sarguja district Chhattisgarh, India, was evaluated. These species, known for their phytochemical richness, were used to synthesize silver nanoparticles (AgNPs) via a green synthesis method. The nanoparticles were characterized by Scanning Electron Microscopy (SEM), EDX and FTIR confirming an average size of 20–50 nm with a spherical morphology, elements and functional groups. Antibacterial activity was assessed against Bacillus circulence, Escherichia coli, Staphylococcus aureus, Raulstonia eutropha and Bacillus subtilis using the agar well diffusion method. The zone of inhibition (ZOI) varied significantly depending on the plant species, extracts, and bacterial strain. C. caesia AgNPs exhibited the highest antibacterial activity with ZOI values ranging from (19–26 mm) in different bacterial strains, while C. longa showed moderate activity (14–25 mm). C. aromatica demonstrated the least effectiveness, with ZOI values of 13–23 mm. The Minimum Inhibitory Concentration (MIC) values ranged from 12.5 to 50 µg/mL, indicating high efficacy of the synthesized AgNPs. The highest antibacterial activity was observed in C.caesia potentially due to variations in soil composition and phytochemical content. Phytochemical analysis revealed higher curcuminoid and other flavonoid content in these samples, which may have enhanced nanoparticle synthesis and bioactivity. The results suggest that AgNPs synthesized from Curcuma species possess potent antibacterial properties, making them promising candidates for developing natural antibacterial agents. Further studies are required to optimize synthesis conditions and explore mechanisms of action. This study highlights the value of integrating nanotechnology with traditional medicinal plants to combat bacterial resistance.</abstract>
+          <keywords locale="en_US">
+            <keyword>Silver nanoparticles</keyword>
+            <keyword>Curcuma</keyword>
+            <keyword>Antibacterial activity</keyword>
+            <keyword>Green synthesis</keyword>
+            <keyword>Chhattisgarh</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Akanksha Jain</givenname>
+              <familyname locale="en_US">a*</familyname>
+              <affiliation locale="en_US">a Department of Biotechnology, Bharti Vishwavidyalaya, Durg, Chhattisgarh - 491001 b Department of Biotechnology, Guru Ghasidas Vishwavidyalaya, Koni, Bilaspur, Chhattisgarh – 495009 c Department of Bioscience, Baylor College of Medicine, Houston, TX 77030, US</affiliation>
+              <email>akankshanakhat@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Dharmendra Kumar Parihar</givenname>
+              <familyname locale="en_US">b</familyname>
+              <affiliation locale="en_US">a Department of Biotechnology, Bharti Vishwavidyalaya, Durg, Chhattisgarh - 491001 b Department of Biotechnology, Guru Ghasidas Vishwavidyalaya, Koni, Bilaspur, Chhattisgarh – 495009 c Department of Bioscience, Baylor College of Medicine, Houston, TX 77030, US</affiliation>
+              <email>akankshanakhat@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="3" id="3">
+              <givenname locale="en_US">BN Tiwary</givenname>
+              <familyname locale="en_US">a</familyname>
+              <affiliation locale="en_US">a Department of Biotechnology, Bharti Vishwavidyalaya, Durg, Chhattisgarh - 491001 b Department of Biotechnology, Guru Ghasidas Vishwavidyalaya, Koni, Bilaspur, Chhattisgarh – 495009 c Department of Bioscience, Baylor College of Medicine, Houston, TX 77030, US</affiliation>
+              <email>akankshanakhat@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="4" id="4">
+              <givenname locale="en_US">Manoj Kushwaha</givenname>
+              <familyname locale="en_US">c</familyname>
+              <affiliation locale="en_US">a Department of Biotechnology, Bharti Vishwavidyalaya, Durg, Chhattisgarh - 491001 b Department of Biotechnology, Guru Ghasidas Vishwavidyalaya, Koni, Bilaspur, Chhattisgarh – 495009 c Department of Bioscience, Baylor College of Medicine, Houston, TX 77030, US</affiliation>
+              <email>akankshanakhat@gmail.com</email>
+            </author>
+          </authors>
+          <pages>58–64</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+  <issue published="1" current="0" access_status="1" url_path="v1n1">
+    <issue_identification>
+      <volume>1</volume>
+      <number>1</number>
+      <year>2024</year>
+      <title locale="en_US">March 2024</title>
+    </issue_identification>
+    <date_published>2024-03-01</date_published>
+    <last_modified>2024-03-01</last_modified>
+    <sections>
+      <section ref="ART" seq="0" editor_restricted="0" meta_indexed="1" meta_reviewed="1" abstracts_not_required="0" hide_title="0" hide_author="0" abstract_word_count="0">
+        <abbrev locale="en_US">ART</abbrev>
+        <title locale="en_US">Articles</title>
+      </section>
+    </sections>
+    <articles>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2024-1-1-1">
+        <id type="internal" advice="ignore">2024-1-1-1</id>
+        <publication locale="en_US" version="1" status="3" seq="1" access_status="0" date_published="2024-03-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.11550341</id>
+          <title locale="en_US">A comprehensive review on Non-Alcoholic Fatty Liver Disease (NAFLD): Clinical Advancement and Drug Treatments</title>
+          <abstract locale="en_US">Hepatic steatosis, fibrosis, cirrhosis, and even hepatocellular cancer can all be part of NAFLD, which also includes less severe forms of fatty liver disease. The global epidemic of nonalcoholic fatty liver disease is mostly attributable to the accumulation of triglycerides and free fatty acids in the liver, a condition exacerbated by obesity and insulin resistance (NAFLD). Metabolic abnormalities or insulin resistance at the disease's physiological core are just two of the many factors that have been hypothesised to have a role in NAFLD development. The risk of death from both liver disease and cardiovascular disease is increased in patients with NAFLD, and NAFLD is quickly becoming the most common reason for a liver transplant, surpassing even liver cancer. Although a liver biopsy is still the gold standard for diagnosis, advances in noninvasive imaging, biochemical, and genetic tests promise to give future clinicians a wealth of new data with which to better understand the disease's pathophysiology and devise more precise treatments. There are already a number of drugs and supplements used for the treatment of NAFLD, but none of them have proven to be the "magic bullet" needed to stop this alarming trend. This review aims to summarise what is currently known regarding the epidemiology, risk factors, diagnosis, pathophysiology, pathologic changes, natural history, and treatment of NAFLD to aid in better understanding the illness and better managing patients with NAFLD.</abstract>
+          <keywords locale="en_US">
+            <keyword>Steatosis</keyword>
+            <keyword>Steatohepatitis</keyword>
+            <keyword>Hepatocellular cancer</keyword>
+            <keyword>Liver disease</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Bhumika</givenname>
+              <familyname locale="en_US">sahu</familyname>
+              <affiliation locale="en_US">Chhatrapati Shivaji Institute of Pharmacy, Durg, Chhattisgarh - 491001</affiliation>
+              <email>bhumikachandel002@gmail.com</email>
+            </author>
+          </authors>
+          <pages>1-7</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2024-1-1-2">
+        <id type="internal" advice="ignore">2024-1-1-2</id>
+        <publication locale="en_US" version="1" status="3" seq="2" access_status="0" date_published="2024-03-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.11550479</id>
+          <title locale="en_US">Impact of sewage water on behavioral response and oxygen consumption of fish Clarius batrachus</title>
+          <abstract locale="en_US">India permits the untreated flow of residential sewage from most major cities into the country's rivers. The large amount of toxic and harmful chemicals are also mixed along with this, which carry harmful effects on the living things present in it, due to depletion of oxygen and change the physicochemical characteristics of water. In the present study we would like to find out the physicochemical characteristics of water (pH, Temp, DO, BOD, COD, Sulphate, and Sulphite) and behavioral response of the fish due to lack of oxygen. We exposed the fish in the sewage water and observed the behavior of the fish in some time interval (24h, 48h, 72h, 96h, and 120 h,144h and 168 h). During the study we have find out erratic , fast and drastic movement of the organisms , decreased rate of the opercular movement , increased surfacing and inability with increasing exposure time</abstract>
+          <keywords locale="en_US">
+            <keyword>Toxicity OD</keyword>
+            <keyword>BOD</keyword>
+            <keyword>Behavioral changes</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Alka</givenname>
+              <familyname locale="en_US">Mishra</familyname>
+              <affiliation locale="en_US">Govt.V.Y.T P.G. Autonomous College Durg. Durg, Chhattisgarh – 491001</affiliation>
+              <email>alkamishra3@gmail.com</email>
+            </author>
+          </authors>
+          <pages>8-14</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2024-1-1-3">
+        <id type="internal" advice="ignore">2024-1-1-3</id>
+        <publication locale="en_US" version="1" status="3" seq="3" access_status="0" date_published="2024-03-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.13222095</id>
+          <title locale="en_US">Adsorption of Toxic Metal Pollutants from Aquatic Environment by Banana Plant: A Review</title>
+          <abstract locale="en_US">Rapid industrialization and urbanization causes huge environmental damage. Pollution of aquatic environment is one of them. Heavy metals are one of the most noticeable contaminants in water, and they typically enter the environment via the discharge of industrial effluent. Since these metals are soluble in water, they can be easily absorbed by living organisms. Even minute quantities of heavy metals in the body can have devastating effects. For this reason, it is crucial to purify water by removing metals. This article defines the adsorption capacity, mechanism, factors affecting the adsorption process, and isothermal, kinetic, and thermodynamic characteristics of activated carbon and biochar generated from banana leaves, stalks, and stems for heavy metals (copper, lead, and cadmium).</abstract>
+          <keywords locale="en_US">
+            <keyword>Banana</keyword>
+            <keyword>Heavy metal</keyword>
+            <keyword>Adsorption</keyword>
+            <keyword>Activated carbon</keyword>
+            <keyword>Biochar</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Meena</givenname>
+              <familyname locale="en_US">Chakraborty</familyname>
+              <affiliation locale="en_US">Govt. Naveen College Bori, Durg, Chhattisgarh, India</affiliation>
+              <email>chakrabortymeena@gmail.com</email>
+            </author>
+          </authors>
+          <pages>15-23</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2024-1-1-4">
+        <id type="internal" advice="ignore">2024-1-1-4</id>
+        <publication locale="en_US" version="1" status="3" seq="4" access_status="0" date_published="2024-03-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.13341940</id>
+          <title locale="en_US">Current Trends in the Treatment of Hepatocellular Carcinoma: Clinical Applications and Advancement</title>
+          <abstract locale="en_US">The fifth most common malignancy in humans is hepatocellular carcinoma (HCC), or liver cancer. Also the most fatal kind of the disease. Increased liver cancer cases threaten world health. Predictions show around one million people will get liver cancer by 2025. Hepatocellular carcinoma accounts for 90% of liver cancer. Globally, hepatocellular carcinoma (HCC) ranks third in death and sixth in incidence. Both B and C hepatitis increase cirrhosis risk. Alcohol intake is five times more risky than hepatitis C. Advanced age, male gender, hepatitis D, and nonalcoholic steatohepatitis are risk factors. The multi-stage HCC pathophysiology is complex. Early hepatocyte malignant transformation and HCC development are caused by multiple causes. To validate the diagnosis, no pathology evidence is required. Various radiologic exams, including as ultrasounds, CT scans, and MRIs, can be conducted as part of a screening. The sole options for treatment that ensure a complete recovery are orthotopic liver transplantation (OLT) or surgical removal. Additional treatments include cryoablation, molecularly targeted medicines, systemic chemotherapy, and radiotherapy. The treatment is determined by the tumor's size, location, other organ damage, and liver function at the beginning. Cirrhosis is a common progression stage for HCC. Prompt antiviral treatment, safe injection practices, hepatitis B immunisation, treatment and education for intravenous drug users and alcoholics, and universal blood product screening can all help prevent hepatocellular carcinoma (HCC).</abstract>
+          <keywords locale="en_US">
+            <keyword>Hepatocellular carcinoma</keyword>
+            <keyword>Cirrhosis</keyword>
+            <keyword>NASH</keyword>
+            <keyword>Hepatitis D</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">Laxmi Sinha</givenname>
+              <familyname locale="en_US">a</familyname>
+              <affiliation locale="en_US">a Chhatrapati Shivaji Institute of Pharmacy, Durg, Chhattisgarh – 491001 b Govt. RMD Girls PG College, Ambikapur, Sant Gahira Guru, Vishwavidyalaya, Ambikapur c Department of Microbiology, Hemchand Yadav University, Durg</affiliation>
+              <email>laxmisinha475@gmail.com , Jainsk77@yahoo.com , rachanadin@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Sanjay Kumar Jain</givenname>
+              <familyname locale="en_US">b</familyname>
+              <affiliation locale="en_US">a Chhatrapati Shivaji Institute of Pharmacy, Durg, Chhattisgarh – 491001 b Govt. RMD Girls PG College, Ambikapur, Sant Gahira Guru, Vishwavidyalaya, Ambikapur c Department of Microbiology, Hemchand Yadav University, Durg</affiliation>
+              <email>laxmisinha475@gmail.com , Jainsk77@yahoo.com , rachanadin@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="3" id="3">
+              <givenname locale="en_US">Rachana Choudhary</givenname>
+              <familyname locale="en_US">c</familyname>
+              <affiliation locale="en_US">a Chhatrapati Shivaji Institute of Pharmacy, Durg, Chhattisgarh – 491001 b Govt. RMD Girls PG College, Ambikapur, Sant Gahira Guru, Vishwavidyalaya, Ambikapur c Department of Microbiology, Hemchand Yadav University, Durg</affiliation>
+              <email>laxmisinha475@gmail.com , Jainsk77@yahoo.com , rachanadin@gmail.com</email>
+            </author>
+          </authors>
+          <pages>24-33</pages>
+        </publication>
+      </article>
+      <article locale="en_US" status="3" submission_progress="0" stage="production" url_path="2024-1-1-8">
+        <id type="internal" advice="ignore">2024-1-1-8</id>
+        <publication locale="en_US" version="1" status="3" seq="5" access_status="0" date_published="2024-03-01" section_ref="ART">
+          <id type="doi" advice="update">10.5281/zenodo.13628834</id>
+          <title locale="en_US">A Review on Advancement of Mouth Dissolving Tablets</title>
+          <abstract locale="en_US">Common issues with traditional dosing forms, such as pills and capsules, include dysphagia, which increases the likelihood of noncompliance and renders the treatment ineffective. Mouth dissolving tablets, which have good hardness, dose homogeneity, and ease of administration, have been designed to eliminate the issues with conventional dosage forms. They are the dosage form of choice for pediatric, geriatric, and travel patients. Researchers seeking methods to improve patients' adherence to their prescribed medications have long been interested in developing more complex oral medication delivery systems. By eliminating administration problems and extending the patent life, mouth-dispensing drug delivery systems (MDDDS) have become a dominant player in the industry. There is no requirement for water during administration of MDDDS because they dissolve and release the drug immediately when they meet saliva. Consequently, these dosage forms have attracted a certain demographic of patients, including those with swallowing difficulties, those who are bedridden, those with mental health issues, the elderly, and children. To improve the disintegration quality of these delicate dosage forms without sacrificing their integrity, several new approaches have been developed recently. Considering the unique characteristics of these dosage forms, this paper seeks to give a comprehensive review of the technical progress achieved so far in the evaluation of mouth-dissolving tablets.</abstract>
+          <keywords locale="en_US">
+            <keyword>Mouth dissolving tablets</keyword>
+            <keyword>Drug Delivery Tablets</keyword>
+            <keyword>Disintegration</keyword>
+          </keywords>
+          <authors>
+            <author include_in_browse="true" user_group_ref="Author" seq="1" id="1">
+              <givenname locale="en_US">M. Kranti Kumar</givenname>
+              <familyname locale="en_US">a</familyname>
+              <affiliation locale="en_US">a Faculty of Pharmacy Bharti Vishwavidyalaya Durg Chhattisgarh – 491001 b Institute of Pharmaceutical Research, GLA University, Mathura, Uttar Pradesh, India – 281406 c Department of Pharmacy, Kalka Institute for Research and Advanced Studies, Meerut, Uttar Pradesh, India – 250002</affiliation>
+              <email>mkrantikumar13@gmail.com , shiv.dydx@gmail.com , pranjal.pharmacy@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="2" id="2">
+              <givenname locale="en_US">Shiv Narayan</givenname>
+              <familyname locale="en_US">b</familyname>
+              <affiliation locale="en_US">a Faculty of Pharmacy Bharti Vishwavidyalaya Durg Chhattisgarh – 491001 b Institute of Pharmaceutical Research, GLA University, Mathura, Uttar Pradesh, India – 281406 c Department of Pharmacy, Kalka Institute for Research and Advanced Studies, Meerut, Uttar Pradesh, India – 250002</affiliation>
+              <email>mkrantikumar13@gmail.com , shiv.dydx@gmail.com , pranjal.pharmacy@gmail.com</email>
+            </author>
+            <author include_in_browse="true" user_group_ref="Author" seq="3" id="3">
+              <givenname locale="en_US">Pranjal Kumar Singh</givenname>
+              <familyname locale="en_US">c</familyname>
+              <affiliation locale="en_US">a Faculty of Pharmacy Bharti Vishwavidyalaya Durg Chhattisgarh – 491001 b Institute of Pharmaceutical Research, GLA University, Mathura, Uttar Pradesh, India – 281406 c Department of Pharmacy, Kalka Institute for Research and Advanced Studies, Meerut, Uttar Pradesh, India – 250002</affiliation>
+              <email>mkrantikumar13@gmail.com , shiv.dydx@gmail.com , pranjal.pharmacy@gmail.com</email>
+            </author>
+          </authors>
+          <pages>34-49</pages>
+        </publication>
+      </article>
+    </articles>
+  </issue>
+</issues>

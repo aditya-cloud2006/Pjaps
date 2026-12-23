@@ -1,0 +1,32 @@
+services:
+  db:
+    image: mariadb:10.11
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ojs_root_password
+      MYSQL_DATABASE: ojs
+      MYSQL_USER: ojs
+      MYSQL_PASSWORD: ojs_password
+    volumes:
+      - ojs_db:/var/lib/mysql
+
+  ojs:
+    image: pkpofficial/ojs:3_4_0-7
+    restart: unless-stopped
+    depends_on:
+      - db
+    ports:
+      - "8080:80"
+    environment:
+      OJS_DB_HOST: db
+      OJS_DB_NAME: ojs
+      OJS_DB_USER: ojs
+      OJS_DB_PASSWORD: ojs_password
+      OJS_CLI_INSTALL: "0"
+    volumes:
+      - ojs_files:/var/www/files
+      - ./plugins/themes/probsciProV2:/var/www/html/plugins/themes/probsciProV2
+
+volumes:
+  ojs_db:
+  ojs_files:
