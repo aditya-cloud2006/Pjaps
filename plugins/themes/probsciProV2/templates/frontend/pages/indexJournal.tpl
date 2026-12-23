@@ -198,7 +198,7 @@
 		{/if}
 
 		<div id="none"><p>No article carries that tag.</p><button type="button" class="btn sm" id="reset">Show all articles</button></div>
-		<div class="desk rv"><div><h3>Message from the Editor's Desk</h3><p>Volume 3, Issue 2</p></div><a class="btn" href="https://www.probsci.com/EditorsMessage/E_Msg_3_2.pdf" target="_blank" rel="noopener">Read the editor's message</a></div>
+		<div class="desk rv"><div><h3>Message from the Editor's Desk</h3><p>Volume 3, Issue 2</p></div><a class="btn" href="{$probsciThemePath}/assets/downloads/E_Msg_3_2.pdf" target="_blank" rel="noopener">Read the editor's message</a></div>
 		<div class="tags rv"><span>Relevant tags</span><button type="button" class="chip">natural polymer</button><button type="button" class="chip">paracetamol</button><button type="button" class="chip">okra mucilage</button><button type="button" class="chip">fenugreek mucilage</button><button type="button" class="chip">superdisintegrants</button><button type="button" class="chip">topical gel</button><button type="button" class="chip">curcumin</button><button type="button" class="chip">buccal film</button><button type="button" class="chip" data-q="mucoadhesive">mucoadhesion</button><button type="button" class="chip">dissolution</button><button type="button" class="chip">crospovidone</button><button type="button" class="chip">ulcerative colitis</button><button type="button" class="chip">chebulagic acid</button><button type="button" class="chip">soapnut</button><button type="button" class="chip" data-q="banana peel pectin">banana pectin</button><button type="button" class="chip">immediate-release</button></div>
 	</div>
 </section>
@@ -289,8 +289,8 @@
 		<div class="quick rv" id="resources">
 			<a href="{url page="submission" op="wizard"}">Submit Article</a>
 			<a href="{url page="about" op="submissions"}">Author's Guidelines</a>
-			<a href="{url page="about" op="submissions"}#downloads">Paper Template</a>
-			<a href="{url page="about" op="submissions"}#downloads">Copyright Form</a>
+			<a href="{$probsciThemePath}/assets/downloads/Paper_Template.docx" target="_blank" rel="noopener">Paper Template</a>
+			<a href="{$probsciThemePath}/assets/downloads/Copyright_Transfer_Form.docx" target="_blank" rel="noopener">Copyright Form</a>
 			<a href="{url page="about" op="submissions"}#apc">Processing Charges</a>
 			<a href="{url page="about" op="editorialTeam"}">Editorial Board</a>
 			<a href="{url page="about"}#indexing">Indexing Information</a>
