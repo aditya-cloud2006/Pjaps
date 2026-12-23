@@ -102,8 +102,12 @@
 	<div class="w">
 		<div class="head rv">
 			<h2>Recently published</h2>
-			<p>Open an article to see its DOI, citation and full text.</p>
+			<p>Open an article to see its DOI, citation and full text, or enter a Paper Code (e.g. <code>2026-3-2-10</code>).</p>
 		</div>
+		<form class="cmp_form" method="get" action="{url page="search" op="search"}" onsubmit="var v=this.querySelector('input[name=query]').value.trim();if(/^\d{4}-\d+-\d+-\d+$/.test(v)){event.preventDefault();location.href='{url page="article" op="view" path=""}'+encodeURIComponent(v);}" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:20px">
+			<input type="search" name="query" placeholder="Enter Paper Code (e.g. 2026-3-2-10), DOI, title or author..." aria-label="Lookup by Paper Code" style="margin:0;flex:1;min-width:220px">
+			<button type="submit" class="btn solid sm">Find &amp; Read Paper</button>
+		</form>
 		<div class="tools" role="group" aria-label="Filter by topic">
 			<button type="button" class="chip" data-topic="all" aria-pressed="true">All articles</button>
 			<button type="button" class="chip" data-topic="natural-polymers" aria-pressed="false">Natural polymers</button>

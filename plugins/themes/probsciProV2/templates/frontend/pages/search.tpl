@@ -7,8 +7,8 @@
 	<div class="w">
 		<div class="ojs-card">
 			<h1 class="ojs-page-title">{translate key="common.search"}</h1>
-			<form class="cmp_form" method="get" action="{url page="search" op="search"}">
-				<input type="search" name="query" value="{$query|escape}" placeholder="Search title, author, or keyword..." aria-label="{translate key="common.search"}">
+			<form class="cmp_form" method="get" action="{url page="search" op="search"}" onsubmit="var v=this.querySelector('input[name=query]').value.trim();if(/^\d{4}-\d+-\d+-\d+$/.test(v)){event.preventDefault();location.href='{url page="article" op="view" path=""}'+encodeURIComponent(v);}">
+				<input type="search" name="query" value="{$query|escape}" placeholder="Search Paper Code (e.g. 2026-3-2-10), title, author, or keyword..." aria-label="{translate key="common.search"}">
 				<button type="submit" class="btn solid sm">{translate key="common.search"}</button>
 			</form>
 

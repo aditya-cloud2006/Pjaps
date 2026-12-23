@@ -1082,6 +1082,10 @@
     "PastIssues": {
       "title": "Archives",
       "source": "PastIssues.aspx"
+    },
+    "Submission_Page": {
+      "title": "Article Submission",
+      "source": "Submission_Page.aspx"
     }
   },
   "downloads": [

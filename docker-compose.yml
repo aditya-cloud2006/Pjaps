@@ -26,6 +26,7 @@ services:
     volumes:
       - ojs_files:/var/www/files
       - ./plugins/themes/probsciProV2:/var/www/html/plugins/themes/probsciProV2
+      - ./data:/var/www/ojs-seed-data
 
 volumes:
   ojs_db:
